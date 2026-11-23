@@ -216,6 +216,7 @@ corregido Nov 2026). El contenedor del hero usa `initial={false}`.
 | `/balanitis` | `app/balanitis/` (pilar salud del pene — card en home Cat. 3) |
 | `/granitos-en-el-pene` | `app/granitos-en-el-pene/` (satélite de /balanitis — sin card, enlaza a VPH/verrugas) |
 | `/agendar` | `app/agendar/` |
+| `/citas` | `app/citas/` (noindex, NO va en sitemap — destino del QR de las tarjetas de presentación: `urologiaroboticaleon.com/citas?utm_source=tarjeta`; botón "Guardar contacto" → `/dr-alejandro-quiroz.vcf`, generado desde contactos.ts) |
 | `/gracias` | `app/gracias/` (noindex — post-conversión, NO va en sitemap) |
 | `/aviso-de-privacidad` | `app/aviso-de-privacidad/` |
 | `/en/international-patients` | `app/en/international-patients/` (única página en inglés) |
@@ -453,6 +454,14 @@ Los QR impresos en consultorio apuntan a `/resena/angeles` y `/resena/muguerza`:
 en `next.config.ts` hacia los enlaces "Pedir reseñas" de cada perfil de Google Business, que viven
 en `src/lib/contactos.ts` (`RESENA_ANGELES`, `RESENA_MUGUERZA`). Si Google cambia un enlace, se
 actualiza ahí y los QR impresos siguen funcionando. `/resena` es la página para elegir sede.
+
+### QR de tarjetas de presentación (Nov 2026)
+El QR impreso apunta a `https://urologiaroboticaleon.com/citas?utm_source=tarjeta` (en GA4, fuente
+"tarjeta"; eventos `click_whatsapp` con motivo `citas-tarjeta`). **No cambiar ni borrar la ruta `/citas`:**
+hay tarjetas impresas. Se usa el dominio propio (no un sitio de terceros) para poder cambiar el destino
+sin reimprimir. La página usa `<a href>` normales que funcionan sin JavaScript, y Vercel conserva el
+último despliegue bueno si un build falla. El riesgo real es el dominio: mantener la renovación
+automática activa. Las tarjetas deben llevar también un teléfono impreso como respaldo.
 
 ### Costos publicados (decisión del Dr., nov 2026)
 - Consulta desde **$1,000 MXN** → /que-hace-un-urologo (texto visible y FAQ).
