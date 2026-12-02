@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import MedicamentosProstataContent from "./MedicamentosProstataContent";
 
 export const metadata: Metadata = {
@@ -187,6 +188,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/medicamentos-prostata"),
   name: "Medicamentos para la Próstata en León, Guanajuato — Guía Clínica",
   description:
     "Información clínica sobre alfabloqueadores, inhibidores de la 5-alfa-reductasa y otros medicamentos para la hiperplasia prostática benigna. Indicaciones, cuándo funcionan y cuándo no son suficientes. Dr. Alejandro Quiroz Compeán.",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import QueHaceUrologoContent from "./QueHaceUrologoContent";
 
 export const metadata: Metadata = {
@@ -174,6 +175,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/que-hace-un-urologo"),
   name: "¿Qué es un urólogo, qué hace y cuándo ir?",
   description:
     "Guía sobre qué es un urólogo, en qué se especializa y cómo se forma, qué atiende la urología, qué síntomas son motivo de consulta, cuándo es urgente acudir y qué esperar de la primera consulta. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CancerTesticularContent from "./CancerTesticularContent";
 
 export const metadata: Metadata = {
@@ -216,6 +217,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/cancer-testicular"),
   name: "Cáncer Testicular en León, Guanajuato — Orquiectomía, Estadificación y Tratamiento",
   description:
     "Información completa sobre diagnóstico, estadificación y tratamiento del cáncer testicular en León, Guanajuato. Orquiectomía radical inguinal, quimioterapia BEP y seguimiento oncológico. Dr. Alejandro Quiroz Compeán, urólogo oncólogo certificado.",

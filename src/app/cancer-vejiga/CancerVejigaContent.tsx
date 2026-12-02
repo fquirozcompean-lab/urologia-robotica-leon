@@ -1,4 +1,5 @@
 ﻿"use client";
+import RevisionMedica from "@/components/RevisionMedica";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -365,6 +366,8 @@ export default function CancerVejigaContent() {
             </div>
           </motion.div>
         </section>
+
+        <RevisionMedica />
 
         {/* ¿QUÉ ES? */}
         <section className="bg-white py-14">

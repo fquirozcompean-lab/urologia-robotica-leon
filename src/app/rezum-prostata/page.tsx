@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import RezumContent from "./RezumContent";
 
 export const metadata: Metadata = {
@@ -127,24 +128,20 @@ const breadcrumbSchema = {
 
 const medicalProcedureSchema = {
   "@context": "https://schema.org",
-  "@type": "MedicalProcedure",
+  "@type": "MedicalTherapy",
   name: "Rezum (terapia con vapor de agua para la próstata)",
   alternateName: ["Rezum", "Terapia de vapor de agua", "Water vapor therapy"],
-  procedureType: "Procedimiento mínimamente invasivo, ambulatorio",
   bodyLocation: "Próstata",
   howPerformed:
     "Se inyecta vapor de agua estéril en el tejido prostático sobrante mediante un acceso por la uretra, sin incisiones. El tejido tratado se reabsorbe poco a poco, reduciendo la obstrucción al flujo urinario. Preserva la eyaculación en la mayoría de los casos.",
   followup:
     "Sonda urinaria temporal unos días; mejoría gradual de los síntomas en las primeras semanas.",
-  indication: {
-    "@type": "MedicalIndication",
-    name: "Hiperplasia prostática benigna (próstata crecida), especialmente de tamaño chico a mediano",
-  },
 };
 
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/rezum-prostata"),
   name: "Rezum para próstata crecida en León, Guanajuato",
   description:
     "Información sobre el Rezum: tratamiento con vapor de agua para el crecimiento de próstata, mínimamente invasivo y que preserva la eyaculación. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

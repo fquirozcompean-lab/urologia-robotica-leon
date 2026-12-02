@@ -1,5 +1,6 @@
 "use client";
 
+import RevisionMedica from "@/components/RevisionMedica";
 import React, { useState } from "react";
 import Link from "next/link";
 import { Info } from "lucide-react";
@@ -89,6 +90,8 @@ export default function CancerProstataAvanzadoContent() {
           </p>
         </div>
       </section>
+
+      <RevisionMedica />
 
       <article className="mx-auto max-w-3xl px-4 py-12 space-y-14">
         {/* QUÉ SIGNIFICA */}

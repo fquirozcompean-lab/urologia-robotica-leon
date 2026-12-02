@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import DisfuncionErectilContent from "./DisfuncionErectilContent";
 
 export const metadata: Metadata = {
@@ -262,6 +263,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/disfuncion-erectil"),
   name: "Disfunción Eréctil en León, Guanajuato — Diagnóstico y Tratamiento Integral",
   description:
     "Guía clínica completa sobre causas, diagnóstico y tratamiento de la disfunción eréctil en León, Guanajuato. Incluye información sobre tratamientos orales, inyecciones intracavernosas, ondas de choque y prótesis peneana. Dr. Alejandro Quiroz Compeán.",

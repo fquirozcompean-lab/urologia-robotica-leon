@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import PetPsmaContent from "./PetPsmaContent";
 
 export const metadata: Metadata = {
@@ -175,6 +176,23 @@ const medicalTestSchema = {
   },
 };
 
+
+const medicalWebPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  ...revisionSchema("/pet-psma-leon"),
+  name: "PET-PSMA en cáncer de próstata",
+  description:
+    "Qué es el PET-PSMA, cuándo se indica en cáncer de próstata y cómo se interpretan sus resultados. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",
+  url: "https://urologiaroboticaleon.com/pet-psma-leon",
+  author: {
+    "@type": "Physician",
+    name: "Dr. Alejandro Quiroz Compeán",
+    url: "https://urologiaroboticaleon.com",
+  },
+  medicalAudience: { "@type": "MedicalAudience", audienceType: "Patient" },
+};
+
 export default function PetPsmaPage() {
   return (
     <>
@@ -189,6 +207,10 @@ export default function PetPsmaPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalTestSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalWebPageSchema) }}
       />
       <PetPsmaContent />
     </>

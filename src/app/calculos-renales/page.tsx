@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CalculosRenalesContent from "./CalculosRenalesContent";
 
 export const metadata: Metadata = {
@@ -238,6 +239,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/calculos-renales"),
   name: "Cálculos Renales (Piedras en el Riñón) en León, Guanajuato",
   description:
     "Información completa sobre diagnóstico, tratamiento y prevención de cálculos renales en León, Guanajuato. Dr. Alejandro Quiroz Compeán, urólogo certificado.",

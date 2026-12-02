@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import HematuriaContent from "./HematuriaContent";
 
 export const metadata: Metadata = {
@@ -122,7 +123,7 @@ const breadcrumbSchema = {
 
 const medicalConditionSchema = {
   "@context": "https://schema.org",
-  "@type": "MedicalCondition",
+  "@type": "MedicalSignOrSymptom",
   name: "Hematuria (sangre en la orina)",
   alternateName: [
     "Sangre en la orina",
@@ -137,7 +138,7 @@ const medicalConditionSchema = {
     code: "R31",
     codingSystem: "ICD-10",
   },
-  possibleCause: [
+  cause: [
     { "@type": "MedicalCause", name: "Infección de vías urinarias" },
     { "@type": "MedicalCause", name: "Cálculos renales o ureterales" },
     { "@type": "MedicalCause", name: "Hiperplasia prostática benigna" },
@@ -149,6 +150,23 @@ const medicalConditionSchema = {
     "@type": "MedicalOrganization",
     name: "Consejo Nacional Mexicano de Urología (CONAMEU)",
   },
+};
+
+
+const medicalWebPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  ...revisionSchema("/hematuria"),
+  name: "Hematuria: sangre en la orina",
+  description:
+    "Causas de la sangre en la orina (hematuria), cuándo es urgente, estudios y tratamiento. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",
+  url: "https://urologiaroboticaleon.com/hematuria",
+  author: {
+    "@type": "Physician",
+    name: "Dr. Alejandro Quiroz Compeán",
+    url: "https://urologiaroboticaleon.com",
+  },
+  medicalAudience: { "@type": "MedicalAudience", audienceType: "Patient" },
 };
 
 export default function HematuriaPage() {
@@ -165,6 +183,10 @@ export default function HematuriaPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalConditionSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalWebPageSchema) }}
       />
       <HematuriaContent />
     </>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import InfeccionUrinariaContent from "./InfeccionUrinariaContent";
 
 export const metadata: Metadata = {
@@ -267,6 +268,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/infeccion-urinaria"),
   name: "Infección Urinaria en León, Guanajuato — Tratamiento Inmediato y Prevención de Recurrencias",
   description:
     "Guía completa sobre síntomas, diagnóstico, tratamiento antibiótico y prevención de infecciones urinarias en León, Guanajuato. Incluye información sobre cistitis, pielonefritis, infecciones recurrentes y bacteriuria asintomática. Dr. Alejandro Quiroz Compeán.",

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 
 const physicianSchema = {
   "@context": "https://schema.org",
-  "@type": "Physician",
+  "@type": ["Physician", "Person"],
   name: "Dr. Alejandro Quiroz Compeán",
   description:
     "Urólogo oncólogo y cirujano robótico certificado en León, Guanajuato. Especialista en cáncer de próstata, cáncer renal, cirugía robótica Da Vinci y HoLEP.",
@@ -54,7 +54,7 @@ const physicianSchema = {
   image:
     "https://urologiaroboticaleon.com/images/foto%20para%20sobre%20mi.png",
   telephone: "+524776330492",
-  medicalSpecialty: ["Urology", "Oncology", "Robotic Surgery"],
+  medicalSpecialty: ["https://schema.org/Urologic", "https://schema.org/Oncologic"],
   hasCredential: [
     {
       "@type": "EducationalOccupationalCredential",

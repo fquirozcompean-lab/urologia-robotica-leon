@@ -1,4 +1,5 @@
 ﻿'use client';
+import RevisionMedica from "@/components/RevisionMedica";
 
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -394,6 +395,8 @@ export default function MedicamentosProstataContent() {
             </div>
           </motion.div>
         </section>
+
+        <RevisionMedica />
 
         {/* IPSS */}
         <section className="mx-auto max-w-5xl px-4 py-16">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import GranitosContent from "./GranitosContent";
 
 export const metadata: Metadata = {
@@ -160,6 +161,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/granitos-en-el-pene"),
   name: "Granitos, bolitas o manchas en el pene: qué son",
   description:
     "Guía sobre los granitos, bolitas o manchas en el pene: causas benignas (pápulas perladas, puntos de Fordyce) frente a verrugas por VPH u otras causas, y cuándo acudir al urólogo. Dr. Alejandro Quiroz Compeán, León, Guanajuato.",

@@ -1,5 +1,6 @@
 "use client";
 
+import RevisionMedica from "@/components/RevisionMedica";
 import React, { useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
@@ -183,6 +184,8 @@ export default function SegundaOpinionContent() {
           </div>
         </motion.div>
       </section>
+
+      <RevisionMedica />
 
       {/* ===== POR QUÉ UNA SEGUNDA OPINIÓN ===== */}
       <section className="bg-editorial py-20 px-4">

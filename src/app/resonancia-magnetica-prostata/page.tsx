@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import ResonanciaProstataContent from "./ResonanciaProstataContent";
 
 export const metadata: Metadata = {
@@ -149,6 +150,23 @@ const medicalTestSchema = {
   },
 };
 
+
+const medicalWebPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  ...revisionSchema("/resonancia-magnetica-prostata"),
+  name: "Resonancia magnética de próstata y PI-RADS",
+  description:
+    "Resonancia magnética multiparamétrica de próstata: para qué sirve, escala PI-RADS y su papel antes de la biopsia. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",
+  url: "https://urologiaroboticaleon.com/resonancia-magnetica-prostata",
+  author: {
+    "@type": "Physician",
+    name: "Dr. Alejandro Quiroz Compeán",
+    url: "https://urologiaroboticaleon.com",
+  },
+  medicalAudience: { "@type": "MedicalAudience", audienceType: "Patient" },
+};
+
 export default function ResonanciaProstataPage() {
   return (
     <>
@@ -163,6 +181,10 @@ export default function ResonanciaProstataPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalTestSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalWebPageSchema) }}
       />
       <ResonanciaProstataContent />
     </>

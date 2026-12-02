@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CancerProstataAvanzadoContent from "./CancerProstataAvanzadoContent";
 
 export const metadata: Metadata = {
@@ -127,6 +128,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/cancer-prostata-avanzado"),
   name: "Cáncer de próstata avanzado y metastásico",
   description:
     "Guía sobre el cáncer de próstata avanzado y metastásico: qué significa, opciones de tratamiento actuales y seguimiento. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import SegundaOpinionContent from "./SegundaOpinionContent";
 
 export const metadata: Metadata = {
@@ -52,6 +53,7 @@ export const metadata: Metadata = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/segunda-opinion-oncologica"),
   name: "Segunda Opinión en Cáncer Urológico",
   description:
     "Segunda opinión especializada en cáncer de próstata, renal, vejiga y testicular con urólogo oncólogo formado en INCan, INCMNSZ y Hospital Albert Einstein. León, Guanajuato.",
@@ -63,7 +65,7 @@ const medicalWebPageSchema = {
   author: {
     "@type": "Physician",
     name: "Dr. Alejandro Quiroz Compeán",
-    medicalSpecialty: ["Urology", "Oncology"],
+    medicalSpecialty: ["https://schema.org/Urologic", "https://schema.org/Oncologic"],
   },
   medicalAudience: {
     "@type": "MedicalAudience",

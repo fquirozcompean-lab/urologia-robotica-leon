@@ -1,5 +1,6 @@
 "use client";
 
+import RevisionMedica from "@/components/RevisionMedica";
 import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -68,6 +69,8 @@ export default function PetPsmaContent() {
           </div>
         </div>
       </section>
+
+      <RevisionMedica />
 
       {/* AVISO: NO REALIZAMOS EL ESTUDIO */}
       <section aria-label="Aviso sobre la realización del estudio" className="bg-editorial border-b-4 border-dorado py-8">

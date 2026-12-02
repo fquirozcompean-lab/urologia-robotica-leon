@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import HoLEPContent from "./HoLEPContent";
 
 export const metadata: Metadata = {
@@ -59,29 +60,25 @@ export const metadata: Metadata = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/holep-cirugia-laser"),
   name: "HoLEP: Cirugía Láser de Próstata en León, Guanajuato",
   description:
     "Información completa sobre cirugía láser HoLEP para hiperplasia prostática benigna. Dr. Alejandro Quiroz Compeán, urólogo certificado en León.",
   url: "https://urologiaroboticaleon.com/holep-cirugia-laser",
   about: {
-    "@type": "MedicalProcedure",
+    "@type": "MedicalTherapy",
     name: "Enucleación Prostática con Láser de Holmium (HoLEP)",
     alternateName: "HoLEP",
-    procedureType: "Cirugía mínimamente invasiva",
     bodyLocation: "Próstata",
     preparation: "Evaluación preoperatoria, estudios de laboratorio e imagen",
     followup: "Alta hospitalaria 24-48h, seguimiento ambulatorio",
     howPerformed:
       "El láser de holmium separa el adenoma prostático de la cápsula sin incisiones externas. Acceso endoscópico transuretral.",
-    indication: {
-      "@type": "MedicalIndication",
-      name: "Hiperplasia Prostática Benigna (HPB)",
-    },
   },
   author: {
     "@type": "Physician",
     name: "Dr. Alejandro Quiroz Compeán",
-    medicalSpecialty: "Urología Oncológica",
+    medicalSpecialty: ["https://schema.org/Urologic", "https://schema.org/Oncologic"],
     address: {
       "@type": "PostalAddress",
       addressLocality: "León",

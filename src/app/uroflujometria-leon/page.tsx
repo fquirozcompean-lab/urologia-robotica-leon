@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import UroflujometriaContent from "./UroflujometriaContent";
 
 export const metadata: Metadata = {
@@ -137,6 +138,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/uroflujometria-leon"),
   name: "Uroflujometría en León, Guanajuato — Qué es, para qué sirve y cómo se realiza",
   description:
     "Información sobre la uroflujometría: estudio no invasivo del flujo urinario para evaluar síntomas del tracto urinario inferior. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

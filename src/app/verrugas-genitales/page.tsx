@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import VerrugasGenitalesContent from "./VerrugasGenitalesContent";
 
 export const metadata: Metadata = {
@@ -243,7 +244,7 @@ const medicalConditionSchema = {
     { "@type": "MedicalTherapy", name: "Imiquimod tópico (bajo supervisión médica)" },
     { "@type": "MedicalTherapy", name: "Podofilotoxina tópica (bajo supervisión médica)" },
   ],
-  prevention: [
+  primaryPrevention: [
     { "@type": "MedicalTherapy", name: "Vacuna Gardasil 9 (>90% de efectividad)" },
     { "@type": "MedicalTherapy", name: "Uso de condón" },
   ],
@@ -261,25 +262,20 @@ const medicalConditionSchema = {
 
 const crioterpiaProcedureSchema = {
   "@context": "https://schema.org",
-  "@type": "MedicalProcedure",
+  "@type": "TherapeuticProcedure",
   name: "Crioterapia para Verrugas Genitales",
-  procedureType: "https://schema.org/TherapeuticProcedure",
   description:
     "Aplicación de nitrógeno líquido a -196°C sobre las verrugas genitales para congelar y destruir el tejido afectado. Procedimiento ambulatorio en consultorio, sin anestesia general, con resultados en 7-10 días. Efectividad del 60-80% con 2-3 sesiones.",
   bodyLocation: "Área genital",
   followup: "Control en 2 semanas para evaluar respuesta y determinar necesidad de sesión adicional",
   preparation: "No requiere preparación especial. Usar ropa cómoda.",
   howPerformed: "Aplicación directa de nitrógeno líquido sobre cada verruga mediante criosonda o spray. Duración 5-10 minutos por sesión.",
-  performer: {
-    "@type": "Physician",
-    name: "Dr. Alejandro Quiroz Compeán",
-    url: "https://urologiaroboticaleon.com",
-  },
 };
 
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/verrugas-genitales"),
   name: "Verrugas Genitales en León, Guanajuato — Tratamiento con Crioterapia, Láser y Electrofulguración",
   description:
     "Guía completa sobre verrugas genitales: identificación, causas, tratamientos disponibles (crioterapia, electrofulguración, láser CO₂, cirugía), prevención y mitos. Tratamiento confidencial en León, Guanajuato. Dr. Alejandro Quiroz Compeán.",

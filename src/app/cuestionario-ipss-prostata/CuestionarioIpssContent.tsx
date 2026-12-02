@@ -1,5 +1,6 @@
 "use client";
 
+import RevisionMedica from "@/components/RevisionMedica";
 import React, { useRef, useState } from "react";
 import Link from "next/link";
 import { AlertTriangle, Lock } from "lucide-react";
@@ -198,6 +199,8 @@ export default function CuestionarioIpssContent() {
           </p>
         </div>
       </section>
+
+      <RevisionMedica />
 
       <article className="mx-auto max-w-3xl px-4 py-12 space-y-12">
         {/* CUESTIONARIO */}

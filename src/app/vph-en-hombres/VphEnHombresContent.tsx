@@ -1,4 +1,5 @@
 ﻿'use client';
+import RevisionMedica from "@/components/RevisionMedica";
 
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -175,6 +176,8 @@ export default function VphEnHombresContent() {
             ))}
           </div>
         </section>
+
+        <RevisionMedica />
 
         {/* QUÉ ES EL VPH */}
         <section className="mx-auto max-w-5xl px-4 py-16">

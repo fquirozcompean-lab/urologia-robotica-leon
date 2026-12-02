@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CancerRenalContent from "./CancerRenalContent";
 
 export const metadata: Metadata = {
@@ -236,6 +237,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/cancer-renal"),
   name: "Cáncer Renal en León, Guanajuato — Nefrectomía Parcial Robótica y Laparoscópica",
   description:
     "Información completa sobre diagnóstico, estadificación y tratamiento quirúrgico del cáncer renal en León, Guanajuato. Enfoque en preservación de función renal. Dr. Alejandro Quiroz Compeán, urólogo oncólogo certificado.",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import DolorRinonContent from "./DolorRinonContent";
 
 export const metadata: Metadata = {
@@ -154,6 +155,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/dolor-de-rinon"),
   name: "Dolor de riñón: dónde se ubica y cómo identificarlo",
   description:
     "Guía sobre el dolor de riñón: dónde se localiza, cómo distinguirlo del dolor de espalda, sus causas, el dolor de riñón en mujeres y cuándo es urgente. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

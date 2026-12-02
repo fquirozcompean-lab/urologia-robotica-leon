@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CuestionarioIpssContent from "./CuestionarioIpssContent";
 
 export const metadata: Metadata = {
@@ -119,6 +120,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/cuestionario-ipss-prostata"),
   name: "Cuestionario IPSS de próstata",
   description:
     "Cuestionario internacional de síntomas prostáticos (IPSS) con cálculo del puntaje e interpretación orientativa. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",

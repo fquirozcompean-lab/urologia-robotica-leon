@@ -1,4 +1,5 @@
 ﻿'use client';
+import RevisionMedica from "@/components/RevisionMedica";
 
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -313,6 +314,8 @@ export default function VerrugasGenitalesContent() {
             ))}
           </div>
         </section>
+
+        <RevisionMedica />
 
         {/* QUÉ SON */}
         <section className="mx-auto max-w-5xl px-4 py-16">

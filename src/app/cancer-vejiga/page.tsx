@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CancerVejigaContent from "./CancerVejigaContent";
 
 export const metadata: Metadata = {
@@ -213,6 +214,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/cancer-vejiga"),
   name: "Cáncer de Vejiga en León, Guanajuato — Diagnóstico y Tratamiento",
   description:
     "Información completa sobre diagnóstico, estadificación y tratamiento del cáncer de vejiga en León, Guanajuato. Dr. Alejandro Quiroz Compeán, urólogo oncólogo certificado.",

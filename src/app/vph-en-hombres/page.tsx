@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import VphEnHombresContent from "./VphEnHombresContent";
 
 export const metadata: Metadata = {
@@ -278,7 +279,7 @@ const medicalConditionSchema = {
     { "@type": "MedicalSymptom", name: "Lesiones en zona anal o perianal" },
     { "@type": "MedicalSymptom", name: "Infección asintomática (mayoría de casos en hombres)" },
   ],
-  prevention: [
+  primaryPrevention: [
     { "@type": "MedicalTherapy", name: "Vacuna Gardasil 9 (>90% de efectividad)" },
     { "@type": "MedicalTherapy", name: "Uso de condón" },
     { "@type": "MedicalTherapy", name: "Reducción de número de parejas sexuales" },
@@ -289,6 +290,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/vph-en-hombres"),
   name: "VPH en Hombres en León, Guanajuato — Síntomas, Diagnóstico, Tratamiento y Vacuna",
   description:
     "Guía clínica completa sobre el virus del papiloma humano (VPH) en hombres: tipos de VPH, síntomas, verrugas genitales, diagnóstico, tratamiento y vacuna Gardasil 9. Consulta confidencial en León, Guanajuato. Dr. Alejandro Quiroz Compeán.",

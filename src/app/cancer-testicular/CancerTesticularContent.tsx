@@ -1,5 +1,6 @@
 "use client";
 
+import RevisionMedica from "@/components/RevisionMedica";
 import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -266,6 +267,8 @@ export default function CancerTesticularContent() {
             </div>
           </motion.div>
         </section>
+
+        <RevisionMedica />
 
         {/* ESTADÍSTICAS CLAVE */}
         <section className="bg-acero text-editorial py-10 px-4">

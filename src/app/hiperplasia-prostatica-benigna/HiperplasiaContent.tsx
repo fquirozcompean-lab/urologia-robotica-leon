@@ -1,4 +1,5 @@
 ﻿"use client";
+import RevisionMedica from "@/components/RevisionMedica";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -297,6 +298,8 @@ export default function HiperplasiaContent() {
             </div>
           </motion.div>
         </section>
+
+        <RevisionMedica />
 
         {/* ¿QUÉ ES LA HPB? */}
         <section className="bg-white py-14">

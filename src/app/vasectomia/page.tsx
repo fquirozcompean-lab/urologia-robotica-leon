@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import VasectomiaContent from "./VasectomiaContent";
 
 export const metadata: Metadata = {
@@ -130,24 +131,20 @@ const breadcrumbSchema = {
 
 const medicalProcedureSchema = {
   "@context": "https://schema.org",
-  "@type": "MedicalProcedure",
+  "@type": "MedicalTherapy",
   name: "Vasectomía sin bisturí",
   alternateName: ["Vasectomía", "Vasectomía no-scalpel"],
-  procedureType: "Procedimiento ambulatorio con anestesia local",
   bodyLocation: "Conducto deferente (escroto)",
   howPerformed:
     "A través de una pequeña punción en el escroto se localizan e interrumpen los conductos deferentes, impidiendo que los espermatozoides lleguen al semen. Sin corte de bisturí ni puntos.",
   followup:
     "Reposo relativo 1-2 días; análisis de semen de control para confirmar la ausencia de espermatozoides antes de considerarla efectiva.",
-  indication: {
-    "@type": "MedicalIndication",
-    name: "Anticoncepción masculina definitiva",
-  },
 };
 
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/vasectomia"),
   name: "Vasectomía sin bisturí en León, Guanajuato",
   description:
     "Información sobre la vasectomía sin bisturí: qué es, cómo se hace, recuperación, efectividad, mitos y reversión. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

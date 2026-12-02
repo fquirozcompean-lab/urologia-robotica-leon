@@ -1,4 +1,5 @@
 ﻿"use client";
+import RevisionMedica from "@/components/RevisionMedica";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -131,6 +132,8 @@ export default function HoLEPContent() {
             </div>
           </motion.div>
         </section>
+
+        <RevisionMedica />
 
         {/* ¿QUÉ ES HOLEP? */}
         <Section id="que-es" className="bg-white">

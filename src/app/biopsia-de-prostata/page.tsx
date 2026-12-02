@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import BiopsiaProstataContent from "./BiopsiaProstataContent";
 
 export const metadata: Metadata = {
@@ -127,14 +128,14 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/biopsia-de-prostata"),
   name: "Biopsia de próstata",
   description:
     "Guía sobre la biopsia de próstata: indicaciones, preparación, cómo se realiza con fusión cognitiva con resonancia, cuidados posteriores, resultados y costo. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",
   url: "https://urologiaroboticaleon.com/biopsia-de-prostata",
   about: {
-    "@type": "MedicalProcedure",
+    "@type": "DiagnosticProcedure",
     name: "Biopsia de próstata",
-    procedureType: "https://schema.org/DiagnosticProcedure",
     bodyLocation: "Próstata",
   },
   author: {

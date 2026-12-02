@@ -51,11 +51,10 @@ const physicianSchema = {
   "@context": "https://schema.org",
   "@type": "Physician",
   name: "Dr. Alejandro Quiroz Compeán",
-  inLanguage: "en",
   image: "https://urologiaroboticaleon.com/foto-dr-alejandro.jpg",
   description:
     "English-speaking urologic oncologist and robotic surgeon in León, Guanajuato, México. Fellowship-trained in urologic oncology at Instituto Nacional de Cancerología (INCan) and in robotic surgery at Hospital Israelita Albert Einstein, São Paulo, Brazil.",
-  medicalSpecialty: ["Urology", "Oncology", "Robotic Surgery"],
+  medicalSpecialty: ["https://schema.org/Urologic", "https://schema.org/Oncologic"],
   url: "https://urologiaroboticaleon.com/en/international-patients",
   address: {
     "@type": "PostalAddress",

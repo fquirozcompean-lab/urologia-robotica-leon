@@ -1,5 +1,6 @@
 "use client";
 
+import RevisionMedica from "@/components/RevisionMedica";
 import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -93,6 +94,8 @@ export default function QueEsProstataContent() {
           </p>
         </div>
       </section>
+
+      <RevisionMedica />
 
       <article className="mx-auto max-w-3xl px-4 py-14 space-y-14">
         {/* QUÉ ES */}

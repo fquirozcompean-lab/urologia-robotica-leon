@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import ProstatitisContent from "./ProstatitisContent";
 
 export const metadata: Metadata = {
@@ -150,6 +151,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/prostatitis"),
   name: "Prostatitis (próstata inflamada): síntomas, causas y tratamiento",
   description:
     "Información sobre la prostatitis o próstata inflamada: tipos, por qué se inflama, dónde duele, diagnóstico y tratamiento. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

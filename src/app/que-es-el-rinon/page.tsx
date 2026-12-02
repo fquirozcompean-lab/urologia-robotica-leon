@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import QueEsRinonContent from "./QueEsRinonContent";
 
 export const metadata: Metadata = {
@@ -154,6 +155,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/que-es-el-rinon"),
   name: "¿Qué es el riñón y cómo funciona?",
   description:
     "Guía informativa sobre el riñón: anatomía, función, y sus problemas más frecuentes (cálculos, infección, tumores y dolor). Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

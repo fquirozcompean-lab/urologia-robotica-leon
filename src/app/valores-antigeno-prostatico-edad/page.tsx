@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import ValoresAntigenoContent from "./ValoresAntigenoContent";
 
 export const metadata: Metadata = {
@@ -156,6 +157,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/valores-antigeno-prostatico-edad"),
   name: "Valores de antígeno prostático (PSA) según la edad",
   description:
     "Guía sobre los valores de referencia del antígeno prostático específico por edad, el antígeno total y libre, las causas de elevación no cancerosas y qué hacer ante un resultado elevado. Dr. Alejandro Quiroz Compeán, urólogo oncólogo en León, Guanajuato.",

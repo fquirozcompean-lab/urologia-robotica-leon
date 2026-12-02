@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import HiperplasiaContent from "./HiperplasiaContent";
 
 export const metadata: Metadata = {
@@ -174,6 +175,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/hiperplasia-prostatica-benigna"),
   name: "Hiperplasia Prostática Benigna (HPB) en León, Guanajuato",
   description:
     "Información completa sobre diagnóstico y tratamiento personalizado de HPB en León, Guanajuato. Dr. Alejandro Quiroz Compeán, urólogo certificado.",

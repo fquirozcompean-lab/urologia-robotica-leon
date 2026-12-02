@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import CancerProstataContent from "./CancerProstataContent";
 
 export const metadata: Metadata = {
@@ -267,6 +268,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/cancer-prostata"),
   name: "Cáncer de Próstata en León, Guanajuato — Diagnóstico y Tratamiento Especializado",
   description:
     "Información completa sobre detección con antígeno prostático (PSA), diagnóstico, estadificación con PET-PSMA y tratamiento del cáncer de próstata en León, Guanajuato. Dr. Alejandro Quiroz Compeán, urólogo oncólogo certificado.",

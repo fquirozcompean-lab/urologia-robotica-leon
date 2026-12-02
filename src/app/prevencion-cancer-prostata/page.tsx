@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import PrevencionContent from "./PrevencionContent";
 
 export const metadata: Metadata = {
@@ -127,6 +128,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/prevencion-cancer-prostata"),
   name: "Prevención del cáncer de próstata: qué funciona",
   description:
     "Guía sobre cómo reducir el riesgo de cáncer de próstata, qué hábitos tienen respaldo científico, los mitos sobre suplementos y la importancia de la detección temprana con antígeno prostático. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

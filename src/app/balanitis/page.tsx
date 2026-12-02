@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import BalanitisContent from "./BalanitisContent";
 
 export const metadata: Metadata = {
@@ -136,7 +137,7 @@ const medicalConditionSchema = {
     code: "N48.1",
     codingSystem: "ICD-10",
   },
-  possibleCause: [
+  cause: [
     { "@type": "MedicalCause", name: "Infección por hongos (Candida)" },
     { "@type": "MedicalCause", name: "Infección bacteriana" },
     { "@type": "MedicalCause", name: "Irritación o higiene inadecuada" },
@@ -152,6 +153,7 @@ const medicalConditionSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/balanitis"),
   name: "Balanitis: causas, síntomas y tratamiento",
   description:
     "Guía sobre la balanitis o inflamación del glande: síntomas, causas, tratamiento y cuándo acudir al urólogo. Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

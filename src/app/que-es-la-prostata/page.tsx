@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { revisionSchema } from "@/lib/revision";
 import QueEsProstataContent from "./QueEsProstataContent";
 
 export const metadata: Metadata = {
@@ -122,6 +123,7 @@ const breadcrumbSchema = {
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  ...revisionSchema("/que-es-la-prostata"),
   name: "¿Qué es la próstata y para qué sirve?",
   description:
     "Guía informativa sobre la próstata: anatomía, función, cambios con la edad y sus problemas más frecuentes (crecimiento, prostatitis y cáncer). Dr. Alejandro Quiroz Compeán, urólogo en León, Guanajuato.",

@@ -90,6 +90,8 @@ src/
 │   │                          Col. "Especialidades": links sitewide a las páginas
 │   │                          prioritarias (próstata, HoLEP, renal, ¿qué hace un urólogo?,
 │   │                          segunda opinión)
+│   ├── RevisionMedica.tsx  ← bloque E-E-A-T "Revisado médicamente por…" debajo del hero de las
+│   │                          31 páginas clínicas; fecha desde src/lib/revision.ts
 │   ├── ServiceCard.tsx     ← tarjeta de especialidad con link
 │   ├── WAButton.tsx        ← botón WA directo con tracking GA4 (prop telefono obligatoria de facto)
 │   ├── WAButtonConSelector.tsx ← botón idéntico a WAButton pero abre SedeSelector (CTAs genéricos)
@@ -148,6 +150,17 @@ antes del primer h2 de sección, por lo que deben ser h2 aunque sean visualmente
 - **Las respuestas de FAQ deben estar en el HTML:** usar `<div hidden={!open}>`, nunca
   `{open && ...}`, que deja la respuesta fuera del HTML hasta el clic y Google no la lee.
   Aplica también a otros acordeones con contenido clínico.
+
+- **Revisión médica (dic 2026):** `src/lib/revision.ts` es la fuente única de la fecha de cada página
+  clínica: alimenta `<RevisionMedica />` (visible) y `...revisionSchema("/ruta")` dentro del
+  `MedicalWebPage` (`reviewedBy` → `#dr-quiroz`, `lastReviewed`). **Al cambiar el contenido clínico de
+  una página, actualizar su fecha ahí.** Página clínica nueva: agregarla al mapa (si falta, el build
+  falla a propósito), insertar `<RevisionMedica />` tras el hero y el spread en su `MedicalWebPage`.
+- **Valores válidos de schema.org (auditoría dic 2026, 37 rutas):** `medicalSpecialty` solo
+  `https://schema.org/Urologic` / `Oncologic`; no existen `procedureType` libres, `indication` en
+  procedimientos, `prevention` (usar `primaryPrevention`), `possibleCause` en condiciones (usar `cause`)
+  ni `performer`. Para `alumniOf`/`worksFor` el Physician debe ser `["Physician", "Person"]`.
+  Validar con validator.schema.org al tocar schemas.
 
 ### Imágenes
 - ✅ Siempre usar `<Image>` de `next/image` (genera WebP/AVIF, srcset, lazy automático)
@@ -293,7 +306,8 @@ huérfanas y schemas rotos corregidos en Jun-Jul 2026):
 3. **Cross-link a /segunda-opinion-oncologica** SI es condición oncológica.
 4. **sitemap.ts** actualizado.
 5. **JSON-LD:** `<script>` nativo (nunca next/script) y **FAQ schema idéntico a
-   las FAQs visibles del Content** — misma lista, mismos textos.
+   las FAQs visibles del Content** — misma lista, mismos textos. Si es clínica: fecha en
+   `src/lib/revision.ts`, `<RevisionMedica />` y `...revisionSchema()` en su `MedicalWebPage`.
 6. **Reglas editoriales aplican también a metadata:** title, description, keywords,
    OG y schemas siguen las mismas prohibiciones que el contenido visible.
 7. **Actualizar la tabla "Páginas existentes"** de este archivo en la misma tarea.

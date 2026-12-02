@@ -1,4 +1,5 @@
 ﻿"use client";
+import RevisionMedica from "@/components/RevisionMedica";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -142,6 +143,8 @@ export default function CancerProstataContent() {
             </div>
           </motion.div>
         </section>
+
+        <RevisionMedica />
 
 
         {/* DATOS CLAVE */}
