@@ -29,7 +29,7 @@ export const REVISIONES: Record<string, string> = {
   "/prostatitis": "2026-11-07",
   "/que-es-el-rinon": "2026-11-07",
   "/que-es-la-prostata": "2026-11-07",
-  "/que-hace-un-urologo": "2026-11-20",
+  "/que-hace-un-urologo": "2026-12-02",
   "/resonancia-magnetica-prostata": "2026-11-17",
   "/rezum-prostata": "2026-11-07",
   "/segunda-opinion-oncologica": "2026-11-07",

@@ -27,7 +27,7 @@ import WAButton from "@/components/WAButton";
 import WAButtonConSelector from "@/components/WAButtonConSelector";
 import CallButton from "@/components/CallButton";
 import { trackDoctoralia } from "@/lib/analytics";
-import { WA_DR, WA_ANGELES, WA_MUGUERZA } from "@/lib/contactos";
+import { WA_DR, WA_ANGELES, WA_MUGUERZA, ASEGURADORAS } from "@/lib/contactos";
 
 const DOCTORALIA = "https://www.doctoralia.com.mx/z/oFar6h";
 
@@ -466,6 +466,40 @@ export default function HomeContent() {
               </div>
             </div>
 
+          </div>
+
+          {/* ASEGURADORAS (misma política en ambas sedes) */}
+          <div id="aseguradoras" className="mt-10 rounded-xl border-2 border-gris-premium/20 bg-white p-8">
+            <h3 className="text-2xl font-bold text-petroleo font-sans">Seguros de gastos médicos</h3>
+            <p className="mt-2 font-serif text-gris-profundo">
+              Trabajamos con las principales aseguradoras en ambos hospitales:
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-2" aria-label="Aseguradoras">
+              {ASEGURADORAS.map((a) => (
+                <li key={a} className="rounded-full border border-acero/30 bg-editorial px-3 py-1.5 font-sans text-sm text-petroleo">
+                  {a}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 grid gap-4 md:grid-cols-2">
+              <div className="rounded-lg bg-editorial p-5">
+                <h4 className="font-sans font-semibold text-petroleo">Consulta de valoración</h4>
+                <p className="mt-1 font-serif text-sm text-gris-profundo leading-relaxed">
+                  Pago en consultorio con factura (CFDI) e informe médico para que tramites el
+                  reembolso con tu aseguradora.
+                </p>
+              </div>
+              <div className="rounded-lg bg-editorial p-5">
+                <h4 className="font-sans font-semibold text-petroleo">Cirugías y procedimientos hospitalarios</h4>
+                <p className="mt-1 font-serif text-sm text-gris-profundo leading-relaxed">
+                  Pago directo con aseguradoras en convenio, mediante carta pase, o trámite por
+                  reembolso.
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 font-sans text-xs text-gris-profundo">
+              Sujeto a autorización y a las condiciones de cada póliza.
+            </p>
           </div>
         </div>
       </section>

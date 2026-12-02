@@ -1,5 +1,6 @@
 // src/app/layout.tsx
 import type { Metadata } from "next";
+import { PAGO_ASEGURADORAS } from "@/lib/contactos";
 import { Plus_Jakarta_Sans, Lora } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
@@ -189,7 +190,7 @@ export default function RootLayout({
                   telephone: "+52-477-633-0492",
                   priceRange: "$$",
                   currenciesAccepted: "MXN",
-                  paymentAccepted: "Efectivo, Tarjeta de crédito, Seguros médicos",
+                  paymentAccepted: PAGO_ASEGURADORAS,
                   medicalSpecialty: ["https://schema.org/Urologic", "https://schema.org/Oncologic"],
                   isAcceptingNewPatients: true,
                   employee: { "@id": "https://urologiaroboticaleon.com/#dr-quiroz" },
@@ -224,7 +225,7 @@ export default function RootLayout({
                   telephone: "+52-477-633-0492",
                   priceRange: "$$",
                   currenciesAccepted: "MXN",
-                  paymentAccepted: "Efectivo, Tarjeta de crédito, Seguros médicos",
+                  paymentAccepted: PAGO_ASEGURADORAS,
                   medicalSpecialty: ["https://schema.org/Urologic", "https://schema.org/Oncologic"],
                   isAcceptingNewPatients: true,
                   employee: { "@id": "https://urologiaroboticaleon.com/#dr-quiroz" },

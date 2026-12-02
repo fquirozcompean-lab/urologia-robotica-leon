@@ -11,6 +11,9 @@ export const metadata: Metadata = {
     "qué es un urólogo y en qué se especializa",
     "qué hace un urólogo",
     "cuántos años estudia un urólogo",
+    "chequeo urológico León",
+    "chequeo de próstata León",
+    "qué incluye un chequeo urológico",
     "qué es un urólogo oncólogo",
     "diferencia entre urólogo y andrólogo",
     "urólogo para qué sirve",
@@ -108,6 +111,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Sin síntomas, se recomienda una revisión de próstata desde los 50 años, o desde los 40-45 si hay antecedentes familiares de cáncer de próstata. Con síntomas, a cualquier edad. Entre los 15 y 35 años conviene la autoexploración testicular mensual.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "¿Qué incluye un chequeo urológico?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Historia clínica, exploración física y examen general de orina; en hombres desde los 50 años (o desde los 40-45 con antecedentes familiares), antígeno prostático y, cuando está indicado, tacto rectal. Según los síntomas se agregan ultrasonido de riñones, vejiga y próstata, el cuestionario IPSS o una uroflujometría. Si todo es normal, la revisión de próstata suele repetirse cada 1 a 2 años.",
       },
     },
     {

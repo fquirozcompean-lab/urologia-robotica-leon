@@ -218,7 +218,7 @@ corregido Nov 2026). El contenedor del hero usa `initial={false}`.
 | `/prevencion-cancer-prostata` | `app/prevencion-cancer-prostata/` (sub-página de /cancer-prostata — sin card, marco de detección/evidencia) |
 | `/valores-antigeno-prostatico-edad` | `app/valores-antigeno-prostatico-edad/` (sub-página de /cancer-prostata — sin card; tabla por edad, total/libre, densidad; enlazada desde el bloque "antes de la biopsia" de /cancer-prostata y desde /prevencion-cancer-prostata) |
 | `/cuestionario-ipss-prostata` | `app/cuestionario-ipss-prostata/` (herramienta — sub-página del hub HPB, sin card; enlazada desde HPB, medicamentos, Rezum y uroflujometría) |
-| `/que-hace-un-urologo` | `app/que-hace-un-urologo/` (pilar general — sin card; prioridad SEO del Dr.; link en footer, home, /agendar y /que-es-el-rinon; menciona consulta desde $1,000 MXN; cubre también "qué es un urólogo y en qué se especializa" y cómo se forma — no crear otra página para esa intención, se canibalizarían) |
+| `/que-hace-un-urologo` | `app/que-hace-un-urologo/` (pilar general — sin card; prioridad SEO del Dr.; link en footer, home, /agendar y /que-es-el-rinon; menciona consulta desde $1,000 MXN; cubre también "qué es un urólogo y en qué se especializa", cómo se forma y el chequeo urológico (#chequeo-urologico, dic 2026) — no crear otra página para esa intención, se canibalizarían) |
 | `/resena` | `app/resena/` (noindex, NO va en sitemap — destino de los QR para pedir reseñas en Google) |
 | `/biopsia-de-prostata` | `app/biopsia-de-prostata/` (sub-página de /cancer-prostata — sin card; enlazada desde Diagnóstico y la FAQ de costo de /cancer-prostata, /resonancia-magnetica-prostata y /valores-antigeno-prostatico-edad) |
 | `/cancer-prostata-avanzado` | `app/cancer-prostata-avanzado/` (sub-página de /cancer-prostata — sin card; enlazada desde la FAQ de supervivencia de /cancer-prostata y desde el resultado de /pet-psma-leon; cross-link a segunda opinión) |
@@ -486,6 +486,15 @@ automática activa. Las tarjetas deben llevar también un teléfono impreso como
 - Cálculos renales: **sin costo publicado** (decisión del Dr.). Se explica que la variedad de
   procedimientos y modificaciones cambia el costo y que se cotiza en consulta.
 Si un costo cambia, actualizar todas esas ubicaciones y correr `scripts/check-faq-sync.mjs --fix`.
+
+### Aseguradoras (decisión del Dr., dic 2026)
+Lista en `ASEGURADORAS` (`src/lib/contactos.ts`): GNP Seguros, AXA Seguros, MetLife México, Seguros
+Monterrey New York Life, Bupa, Allianz, Mapfre, Seguros Atlas, Seguros Inbursa, BBVA y Red Médica de la
+Universidad de Guanajuato. Misma política en ambas sedes: **consulta** con pago en consultorio, factura
+(CFDI) e informe médico para reembolso; **cirugías y procedimientos** con pago directo por convenio
+(carta pase) o reembolso. Siempre con la nota "Sujeto a autorización y a las condiciones de cada
+póliza". Se muestra en el home (#aseguradoras, sección Ubicaciones) y alimenta `paymentAccepted` del
+schema (`PAGO_ASEGURADORAS`). No prometer pago directo en consulta.
 
 ### Biopsia de próstata: cómo se presenta
 El Dr. hace la biopsia **transrectal** con **fusión cognitiva** (estudia la resonancia y dirige

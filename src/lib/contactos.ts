@@ -17,6 +17,25 @@ export const EMAIL_CONTACTO = "urologoquiroz@gmail.com";
 export const RESENA_ANGELES = "https://g.page/r/CZ_5DgwkICgwEBM/review";
 export const RESENA_MUGUERZA = "https://g.page/r/CWyF-9f5xcThEBM/review";
 
+// Aseguradoras con las que trabaja el Dr. (decisión del Dr., dic 2026). Misma política en ambas
+// sedes. Se muestran en la sección Ubicaciones del home y en paymentAccepted del schema.
+export const ASEGURADORAS = [
+  "GNP Seguros",
+  "AXA Seguros",
+  "MetLife México",
+  "Seguros Monterrey New York Life",
+  "Bupa",
+  "Allianz",
+  "Mapfre",
+  "Seguros Atlas",
+  "Seguros Inbursa",
+  "BBVA",
+  "Red Médica de la Universidad de Guanajuato",
+] as const;
+
+export const PAGO_ASEGURADORAS =
+  "Efectivo, Tarjeta de crédito, Seguros de gastos médicos: " + ASEGURADORAS.join(", ");
+
 export const SEDES = {
   angeles: {
     id: "angeles",

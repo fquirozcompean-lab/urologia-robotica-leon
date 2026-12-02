@@ -281,6 +281,57 @@ export default function QueHaceUrologoContent() {
           </ul>
         </section>
 
+        {/* CHEQUEO UROLÓGICO */}
+        <section id="chequeo-urologico">
+          <H2>Chequeo urológico: qué incluye y cada cuándo hacerlo</H2>
+          <p className="text-slate-700 leading-relaxed mb-5">
+            Un chequeo urológico es una revisión preventiva, aunque no tengas síntomas. Se adapta a
+            tu edad y tus antecedentes, y en general incluye:
+          </p>
+          <ul className="space-y-3">
+            {[
+              ["Historia clínica", "Síntomas urinarios o sexuales, antecedentes familiares de cáncer de próstata o de riñón, cálculos previos y los medicamentos que tomas."],
+              ["Exploración física", "Del abdomen y los genitales y, en la revisión de próstata, el tacto rectal cuando está indicado."],
+              ["Examen general de orina", "Detecta sangre, datos de infección o glucosa en la orina."],
+              ["Antígeno prostático (PSA)", "En hombres desde los 50 años, o desde los 40-45 si el padre o un hermano tuvo cáncer de próstata."],
+              ["Ultrasonido de riñones, vejiga y próstata", "Cuando hay síntomas, sangre en la orina o antecedentes de cálculos."],
+              ["Cuestionario IPSS y uroflujometría", "Si orinas con chorro débil, con esfuerzo o te levantas de noche a orinar."],
+            ].map(([t, d]) => (
+              <li key={t} className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                <h3 className="font-semibold text-slate-900">{t}</h3>
+                <p className="mt-1 text-sm text-slate-700 leading-relaxed">{d}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-slate-700 leading-relaxed">
+            <strong>¿Cada cuándo?</strong> Si todo sale normal, en la mayoría de los hombres basta con
+            repetir la revisión de próstata cada 1 a 2 años; si el antígeno es muy bajo, el intervalo
+            puede ser mayor. El urólogo lo define según tus resultados y tu riesgo. En las mujeres, el
+            chequeo se enfoca en infecciones urinarias que se repiten, sangre en la orina y cálculos.
+          </p>
+          <p className="mt-4 text-slate-700 leading-relaxed">
+            La consulta tiene un costo desde $1,000 MXN; los estudios de laboratorio e imagen se
+            cotizan aparte y solo se piden los necesarios.
+          </p>
+          <ul className="mt-4 space-y-1 text-sm">
+            <li>
+              <Link href="/valores-antigeno-prostatico-edad" className="text-acero font-medium hover:underline">
+                Valores de antígeno prostático según la edad →
+              </Link>
+            </li>
+            <li>
+              <Link href="/cuestionario-ipss-prostata" className="text-acero font-medium hover:underline">
+                Cuestionario IPSS de síntomas urinarios →
+              </Link>
+            </li>
+            <li>
+              <Link href="/prevencion-cancer-prostata" className="text-acero font-medium hover:underline">
+                Detección temprana del cáncer de próstata →
+              </Link>
+            </li>
+          </ul>
+        </section>
+
         {/* MUJERES */}
         <section>
           <H2>¿El urólogo también atiende mujeres?</H2>
@@ -383,6 +434,13 @@ export default function QueHaceUrologoContent() {
               Sin síntomas, se recomienda una revisión de próstata desde los 50 años, o desde los
               40-45 si hay antecedentes familiares de cáncer de próstata. Con síntomas, a cualquier
               edad. Entre los 15 y 35 años conviene la autoexploración testicular mensual.
+            </FAQItem>
+            <FAQItem q="¿Qué incluye un chequeo urológico?">
+              Historia clínica, exploración física y examen general de orina; en hombres desde los 50
+              años (o desde los 40-45 con antecedentes familiares), antígeno prostático y, cuando está
+              indicado, tacto rectal. Según los síntomas se agregan ultrasonido de riñones, vejiga y
+              próstata, el cuestionario IPSS o una uroflujometría. Si todo es normal, la revisión de
+              próstata suele repetirse cada 1 a 2 años.
             </FAQItem>
             <FAQItem q="¿El urólogo también atiende mujeres?">
               Sí. Atiende el aparato urinario de las mujeres: cálculos renales, infecciones
