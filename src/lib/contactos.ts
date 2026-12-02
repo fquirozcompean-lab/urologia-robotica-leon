@@ -29,12 +29,12 @@ export const ASEGURADORAS = [
   "Mapfre",
   "Seguros Atlas",
   "Seguros Inbursa",
-  "BBVA",
+  "BBVA Seguros",
   "Red Médica de la Universidad de Guanajuato",
 ] as const;
 
 export const PAGO_ASEGURADORAS =
-  "Efectivo, Tarjeta de crédito, Seguros de gastos médicos: " + ASEGURADORAS.join(", ");
+  "Efectivo, Tarjeta de crédito, Tarjeta de débito, Transferencia, Seguros de gastos médicos: " + ASEGURADORAS.join(", ");
 
 export const SEDES = {
   angeles: {

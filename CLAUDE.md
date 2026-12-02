@@ -489,7 +489,7 @@ Si un costo cambia, actualizar todas esas ubicaciones y correr `scripts/check-fa
 
 ### Aseguradoras (decisión del Dr., dic 2026)
 Lista en `ASEGURADORAS` (`src/lib/contactos.ts`): GNP Seguros, AXA Seguros, MetLife México, Seguros
-Monterrey New York Life, Bupa, Allianz, Mapfre, Seguros Atlas, Seguros Inbursa, BBVA y Red Médica de la
+Monterrey New York Life, Bupa, Allianz, Mapfre, Seguros Atlas, Seguros Inbursa, BBVA Seguros y Red Médica de la
 Universidad de Guanajuato. Misma política en ambas sedes: **consulta** con pago en consultorio, factura
 (CFDI) e informe médico para reembolso; **cirugías y procedimientos** con pago directo por convenio
 (carta pase) o reembolso. Siempre con la nota "Sujeto a autorización y a las condiciones de cada
