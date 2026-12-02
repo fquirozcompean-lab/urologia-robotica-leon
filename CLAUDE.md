@@ -18,7 +18,11 @@ Ambos perfiles de Google Business usan el teléfono 477 633 0492. El schema
 `MedicalClinic` de `layout.tsx` tiene un bloque por perfil y debe coincidir **exactamente**
 con ellos (nombre, dirección, teléfono): la consistencia NAP pesa para aparecer en el
 mapa de "urólogo León". Al cambiar algo en un perfil de Business, actualizar aquí y en
-`layout.tsx`. **Decisión del Dr. (Oct–Nov 2026): no publicar horas de atención** en el schema
+`layout.tsx`. El JSON-LD es un solo `@graph` (dic 2026): `#dr-quiroz` (`["Physician","Person"]`,
+cédulas, certificación CONAMEU, `alumniOf`, `workLocation`) y `#clinica-angeles` / `#clinica-muguerza`
+(`MedicalClinic`, `employee` → `#dr-quiroz`). `medicalSpecialty` solo con valores válidos de schema.org
+(`https://schema.org/Urologic`, `https://schema.org/Oncologic`); "Robotic Surgery" no existe.
+`geo` de cada sede = pin de su perfil de Business (Muguerza 21.1346192, -101.6233592). **Decisión del Dr. (Oct–Nov 2026): no publicar horas de atención** en el schema
 (`openingHours`) ni en el sitio; solo los días de consulta de cada sede, para que el paciente agende. (Jul–Oct 2026 el schema tenía solo Ángeles, con CP 37160 erróneo y con los
 días de Muguerza asignados a Ángeles — corregido Oct 2026.)
 
@@ -86,10 +90,6 @@ src/
 │   │                          Col. "Especialidades": links sitewide a las páginas
 │   │                          prioritarias (próstata, HoLEP, renal, ¿qué hace un urólogo?,
 │   │                          segunda opinión)
-│   ├── BannerNoviembre.tsx ← campaña temporal en home y /cancer-prostata. Se oculta sola el
-│   │                          1 dic 2026 (FIN_CAMPANA). Eliminar el componente y sus 2 usos
-│   │                          en el primer cambio de diciembre, o actualizar la fecha para
-│   │                          la campaña del año siguiente.
 │   ├── ServiceCard.tsx     ← tarjeta de especialidad con link
 │   ├── WAButton.tsx        ← botón WA directo con tracking GA4 (prop telefono obligatoria de facto)
 │   ├── WAButtonConSelector.tsx ← botón idéntico a WAButton pero abre SedeSelector (CTAs genéricos)

@@ -22,7 +22,6 @@ import {
   Scissors,
   Bandage,
 } from "lucide-react";
-import BannerNoviembre from "@/components/BannerNoviembre";
 import ServiceCard from "@/components/ServiceCard";
 import WAButton from "@/components/WAButton";
 import WAButtonConSelector from "@/components/WAButtonConSelector";
@@ -108,7 +107,6 @@ export default function HomeContent() {
         </div>
       </section>
 
-      <BannerNoviembre motivo="home-noviembre" />
 
       {/* ===== ACCESOS RÁPIDOS ===== */}
       <section className="py-10 px-4 bg-white border-b border-gris-premium/10">

@@ -127,7 +127,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-dorado/30 pt-8 text-center text-sm text-editorial/70 font-serif space-y-1">
-          <p>© 2025 Dr. Alejandro Quiroz Compeán. Todos los derechos reservados.</p>
+          <p suppressHydrationWarning>© {new Date().getFullYear()} Dr. Alejandro Quiroz Compeán. Todos los derechos reservados.</p>
           <p>Urología Oncológica y Cirugía Avanzada en León, Guanajuato</p>
           <p className="text-xs text-editorial/65 pt-1">
             Aviso de Publicidad COFEPRIS: 2611072002A00152
