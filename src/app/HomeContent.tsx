@@ -51,12 +51,20 @@ export default function HomeContent() {
                 Urólogo oncólogo certificado · León, Guanajuato
               </div>
 
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 font-sans leading-tight">
-                Urólogo oncólogo en León especializado en cáncer de próstata, cáncer renal y cirugía robótica
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 font-sans leading-tight">
+                Urólogo en León, Guanajuato
               </h1>
 
-              <p className="text-xl md:text-2xl mb-4 font-serif text-editorial/90 leading-relaxed">
-                Dr. Alejandro Quiroz Compeán — Certificado por CONAMEU, con alta especialidad en Urología Oncológica (INCan) y formación en cirugía robótica urológica en el Hospital Albert Einstein, São Paulo.
+              <h2 className="text-xl md:text-2xl mb-5 font-sans font-semibold text-quirurgico-claro leading-snug">
+                Urólogo oncólogo con alta especialidad en cáncer de próstata, riñón y vejiga
+              </h2>
+
+              <p className="text-lg md:text-xl mb-4 font-serif text-editorial/90 leading-relaxed">
+                El Dr. Alejandro Quiroz Compeán brinda atención integral en padecimientos urológicos
+                —próstata, cálculos renales, infecciones urinarias y salud sexual—, con alta
+                especialidad en Urología Oncológica (INCan) y formación en cirugía robótica en el
+                Hospital Israelita Albert Einstein, São Paulo. Certificado por CONAMEU. Consulta en Hospital Ángeles León
+                y Christus Muguerza Altagracia.
               </p>
 
               <p className="text-lg md:text-xl mb-10 font-serif italic text-dorado">
@@ -93,7 +101,7 @@ export default function HomeContent() {
               <div className="relative">
                 <Image
                   src="/images/foto-para-web.png"
-                  alt="Dr. Alejandro Quiroz Compeán — Urólogo oncólogo en León, Guanajuato"
+                  alt="Dr. Alejandro Quiroz Compeán, urólogo y urólogo oncólogo en León, Guanajuato"
                   width={800}
                   height={900}
                   priority
