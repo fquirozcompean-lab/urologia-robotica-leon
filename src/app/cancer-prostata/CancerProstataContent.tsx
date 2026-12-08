@@ -125,7 +125,7 @@ export default function CancerProstataContent() {
               Cáncer de Próstata: Diagnóstico y Tratamiento Especializado en León
             </h1>
             <p className="text-xl md:text-2xl font-serif text-editorial/85 leading-relaxed max-w-3xl mx-auto mb-4">
-              Detección temprana y tratamiento de precisión. Urólogo oncólogo certificado y cirujano robótico formado en el INCan y Hospital Albert Einstein (Brasil).
+              Detección temprana y tratamiento de precisión. Urólogo oncólogo certificado, con alta especialidad en el INCan y formación en cirugía robótica en el Hospital Israelita Albert Einstein (Brasil).
             </p>
             <p className="text-quirurgico-claro font-sans font-medium italic mb-10">
               &ldquo;El diagnóstico temprano transforma el pronóstico del cáncer de próstata.&rdquo;
@@ -164,7 +164,8 @@ export default function CancerProstataContent() {
               <p className="mt-4 text-slate-700 leading-relaxed max-w-3xl">
                 El cáncer de próstata es el tumor maligno{" "}
                 <strong>más frecuente en hombres mexicanos</strong> —después del cáncer de piel— y
-                la segunda causa de muerte por cáncer en varones. Se origina en las células de la
+                la <strong>primera causa de muerte por cáncer en hombres en México</strong>{" "}
+                (GLOBOCAN 2022, Agencia Internacional para la Investigación del Cáncer; INEGI). Se origina en las células de la
                 glándula prostática y en sus etapas tempranas generalmente{" "}
                 <strong>no produce síntomas</strong>, por eso la detección oportuna es
                 fundamental. El <strong>antígeno prostático específico (PSA)</strong> es
@@ -208,8 +209,8 @@ export default function CancerProstataContent() {
                   color: "border-teal-300 bg-teal-50",
                 },
                 {
-                  stat: "~95%",
-                  desc: "de los casos en etapa inicial no presentan síntomas",
+                  stat: "Sin síntomas",
+                  desc: "en la gran mayoría de los casos en etapa inicial",
                   color: "border-amber-300 bg-amber-50",
                 },
               ].map((item) => (
@@ -257,8 +258,8 @@ export default function CancerProstataContent() {
                   desc: "Mutaciones en genes BRCA1/BRCA2 y Lynch aumentan el riesgo. También se asocian con formas más agresivas de la enfermedad.",
                 },
                 {
-                  title: "Dieta y obesidad",
-                  desc: "Una dieta alta en grasas animales y la obesidad se asocian con mayor riesgo. El sedentarismo y los hábitos poco saludables también influyen.",
+                  title: "Obesidad y estilo de vida",
+                  desc: "La obesidad se asocia con formas más agresivas de la enfermedad. La relación con la dieta es menos clara; una alimentación saludable y la actividad física ayudan a la salud en general.",
                 },
               ].map((r) => (
                 <Card key={r.title}>
@@ -352,14 +353,15 @@ export default function CancerProstataContent() {
                 <p className="text-sm text-amber-900 leading-relaxed">
                   Muchos síntomas urinarios como los listados también pueden deberse a{" "}
                   <strong>hiperplasia prostática benigna (HBP)</strong>, que no es cáncer.
-                  Por eso, <strong>no espere a tener síntomas</strong>: la prueba de antígeno
+                  Por eso, <strong>no esperes a tener síntomas</strong>: la prueba de antígeno
                   prostático en sangre, junto con la exploración
                   física, permite detectar el cáncer de próstata en etapas donde es
                   curable.
                 </p>
                 <p className="mt-4 text-sm text-amber-900 leading-relaxed">
-                  <strong>Recomendación:</strong> solicite su antígeno prostático anual a partir de los{" "}
-                  <strong>50 años</strong> (o 40-45 si tiene factores de riesgo).
+                  <strong>Recomendación:</strong> revisa tu antígeno prostático a partir de los{" "}
+                  <strong>50 años</strong> (o desde los 40-45 si tienes factores de riesgo). Según el
+                  resultado, se repite cada 1 a 2 años o con un intervalo mayor.
                 </p>
                 <div className="mt-5">
                   <WASelectorLink mensaje={"Hola Dr. Quiroz, quiero solicitar una prueba de antígeno prostático."} motivo="psa">
@@ -508,7 +510,7 @@ export default function CancerProstataContent() {
                 {
                   step: "06",
                   title: "Estadificación TNM",
-                  desc: "Evaluación de la extensión local (T), ganglionar (N) y a distancia (M) mediante RM pélvica y gammagrafía ósea cuando está indicado.",
+                  desc: "Evaluación de la extensión local (T), ganglionar (N) y a distancia (M) mediante resonancia, tomografía, gammagrama óseo o PET-PSMA, según el riesgo.",
                 },
               ].map((d) => (
                 <Card key={d.step}>
@@ -591,8 +593,8 @@ export default function CancerProstataContent() {
                   tag: "Riesgo intermedio / alto · Localizado",
                   tagColor: "bg-blue-100 text-blue-700",
                   title: "Prostatectomía Robótica (Da Vinci)",
-                  body: "Cuando la cirugía es la opción adecuada para tu caso, la vía robótica ofrece ventajas quirúrgicas importantes: visión 3D magnificada, gran precisión, preservación de nervios, mínimo sangrado y hospitalización de 1–2 días. El Dr. Quiroz realizó su formación en cirugía robótica en el Hospital Albert Einstein (Brasil) y el INCan.",
-                  note: "Ventaja clave: el PSA cae a cero días después de la cirugía, lo que permite detectar recurrencia de forma temprana y precisa.",
+                  body: "Cuando la cirugía es la opción adecuada para tu caso, la vía robótica ofrece ventajas quirúrgicas importantes: visión 3D magnificada, gran precisión, preservación de nervios, mínimo sangrado y hospitalización de 1–2 días. El Dr. Quiroz la realiza con el sistema Da Vinci en Hospital Ángeles León; se formó en cirugía robótica en el Hospital Israelita Albert Einstein (Brasil) y en urología oncológica en el INCan.",
+                  note: "Ventaja clave: el PSA se vuelve indetectable en las semanas siguientes a la cirugía, lo que permite detectar una recurrencia de forma temprana y precisa.",
                 },
                 {
                   tag: "Riesgo intermedio / alto · Localizado o localmente avanzado",
@@ -605,7 +607,7 @@ export default function CancerProstataContent() {
                   tag: "Enfermedad avanzada o metastásica",
                   tagColor: "bg-orange-100 text-orange-700",
                   title: "Hormonoterapia y tratamiento sistémico",
-                  body: "La deprivación androgénica (LHRH) es la base del tratamiento en enfermedad avanzada. Se combina con nuevos agentes hormonales de segunda generación (enzalutamida, abiraterona, apalutamida) y, en algunos casos, quimioterapia (docetaxel) o tratamiento con PSMA. El objetivo en esta etapa es control de la enfermedad y calidad de vida.",
+                  body: "La deprivación androgénica (análogos o antagonistas de LHRH) es la base del tratamiento en enfermedad avanzada. Se combina con nuevos agentes hormonales de segunda generación (enzalutamida, abiraterona, apalutamida) y, en algunos casos, quimioterapia (docetaxel) o terapia con radioligandos dirigidos a PSMA (lutecio-177). El objetivo en esta etapa es control de la enfermedad y calidad de vida.",
                   note: "El cáncer de próstata metastásico es hoy tratable durante muchos años gracias a los avances en tratamiento sistémico.",
                 },
               ].map((t) => (
@@ -711,7 +713,7 @@ export default function CancerProstataContent() {
                   transition={{ duration: 0.5 }}
                   className="rounded-2xl bg-white/10 border border-white/20 p-5 hover:bg-white/15 transition"
                 >
-                  <div className="text-3xl mb-3">{v.icon}</div>
+                  <div className="text-3xl mb-3" aria-hidden="true">{v.icon}</div>
                   <h3 className="font-semibold text-white">{v.title}</h3>
                   <p className="text-sm text-slate-300 mt-2 leading-relaxed">{v.desc}</p>
                 </motion.div>
@@ -736,7 +738,7 @@ export default function CancerProstataContent() {
                 </h2>
                 <p className="mt-4 text-slate-700 leading-relaxed">
                   El <strong>Dr. Alejandro Quiroz Compeán</strong> es urólogo con alta especialidad
-                  en <strong>Urología Oncológica y Cirugía Robótica</strong>. Realizó su formación
+                  en <strong>Urología Oncológica</strong> y formación en <strong>Cirugía Robótica</strong>. Realizó su formación
                   oncológica en el <strong>Instituto Nacional de Cancerología (INCan)</strong> y su
                   posgrado en cirugía robótica en el{" "}
                   <strong>Hospital Israelita Albert Einstein, São Paulo, Brasil</strong>.
@@ -753,7 +755,7 @@ export default function CancerProstataContent() {
                       Agendar consulta
                     </Button>
                   </WASelectorLink>
-                  <Link href="/">
+                  <Link href="/sobre-mi">
                     <Button className="bg-slate-100 text-slate-800 hover:bg-slate-200">
                       Ver perfil completo
                     </Button>
@@ -866,9 +868,9 @@ export default function CancerProstataContent() {
                 highlight
               >
                 Se recomienda iniciar la detección con PSA a partir de los{" "}
-                <strong>50 años</strong> en hombres de riesgo promedio. Si tiene antecedentes
-                familiares de primer grado o es de ascendencia afroamericana, se recomienda
-                desde los <strong>40-45 años</strong>. Consulte con el Dr. Quiroz para una
+                <strong>50 años</strong> en hombres de riesgo promedio. Si tienes antecedentes
+                familiares de primer grado o eres de ascendencia africana, se recomienda
+                desde los <strong>40-45 años</strong>. Consulta con el Dr. Quiroz para una
                 evaluación personalizada.
               </FAQItem>
 
@@ -916,10 +918,12 @@ export default function CancerProstataContent() {
                 </Link>
               </FAQItem>
               <FAQItem q="¿Puedo curarme del cáncer de próstata?">
-                Sí. Cuando se detecta en etapa localizada, la tasa de supervivencia a 5 años{" "}
-                <strong>supera el 98%</strong>. Con el tratamiento adecuado —cirugía robótica,
-                radioterapia o vigilancia activa— la mayoría de los hombres viven una vida plena.
-                La clave es la detección temprana mediante PSA y una evaluación urológica oportuna.
+                En la mayoría de los casos detectados en etapa localizada, sí: la cirugía robótica
+                o la radioterapia tienen intención curativa, y la supervivencia a 5 años{" "}
+                <strong>supera el 98%</strong>. En los cánceres de bajo riesgo, la vigilancia
+                activa evita tratamientos innecesarios y permite tratar a tiempo si la enfermedad
+                avanza. La clave es la detección temprana mediante PSA y una evaluación urológica
+                oportuna.
               </FAQItem>
 
               <FAQItem q="¿Qué síntomas da el cáncer de próstata en etapa 1 (inicial)?">
@@ -942,8 +946,8 @@ export default function CancerProstataContent() {
               </FAQItem>
 
               <FAQItem q="¿La biopsia de próstata es dolorosa?">
-                Se realiza con <strong>anestesia local o sedación</strong> y la molestia es
-                tolerable para la gran mayoría de los pacientes. Dura 15-20 minutos y se guía
+                Se realiza con <strong>sedación a cargo de un anestesiólogo</strong>, así que
+                durante el procedimiento estás cómodo. Dura 15-20 minutos y se guía
                 por ultrasonido y, cuando hay resonancia, con fusión cognitiva. Puede
                 haber molestias leves posteriores —pequeñas cantidades de sangre en orina o
                 semen— que se resuelven en días.
@@ -955,6 +959,17 @@ export default function CancerProstataContent() {
                 antes de la biopsia), biopsia de fusión dirigida a zonas sospechosas y
                 seguimiento estrecho del PSA. Lo importante es <strong>no abandonar el
                 seguimiento</strong> mientras el PSA permanezca elevado.
+              </FAQItem>
+
+              <FAQItem q="¿Qué significa el Gleason (grupo ISUP) de mi biopsia?">
+                Es la calificación que da el patólogo según qué tan distintas se ven las células
+                del cáncer comparadas con las normales. El Gleason suma los dos patrones más
+                frecuentes (por ejemplo, 3+4=7) y hoy se acompaña del <strong>grupo ISUP, del 1
+                al 5</strong>: el grupo 1 (Gleason 6) es de bajo grado y crecimiento lento, y a
+                menudo candidato a vigilancia activa; los grupos 2 y 3 (Gleason 3+4 y 4+3) son
+                intermedios; los grupos 4 y 5 (Gleason 8 a 10) son de alto grado. Se interpreta
+                junto con el antígeno prostático, la etapa y cuántas muestras salieron positivas
+                para definir el riesgo y el tratamiento.
               </FAQItem>
 
               <FAQItem q="¿El cáncer de próstata es mortal?">
@@ -986,10 +1001,16 @@ export default function CancerProstataContent() {
 
               <FAQItem q="¿Los seguros médicos cubren el tratamiento del cáncer de próstata?">
                 Muchos seguros de gastos médicos mayores cubren el diagnóstico y el
-                tratamiento, incluida la cirugía robótica según la póliza. Se te entrega una{" "}
-                <strong>carta médica detallando la indicación</strong> para el trámite con tu
-                aseguradora. Te recomendamos verificar tu cobertura específica antes de
-                iniciar el proceso.
+                tratamiento, incluida la cirugía robótica según la póliza. Trabajamos con las
+                principales aseguradoras, como GNP, AXA, MetLife, Monterrey New York Life y Bupa.
+                La consulta se paga en consultorio con factura e informe médico para reembolso;
+                la cirugía puede ser por pago directo con aseguradoras en convenio (carta pase) o
+                por reembolso, sujeto a autorización y a las condiciones de cada póliza. Se te
+                entrega una <strong>carta médica detallando la indicación</strong> para el
+                trámite.{" "}
+                <Link href="/#aseguradoras" className="text-acero font-medium hover:underline">
+                  Ver todas las aseguradoras →
+                </Link>
               </FAQItem>
 
               <FAQItem q="¿Cómo comienza el cáncer de próstata?">
@@ -1015,10 +1036,11 @@ export default function CancerProstataContent() {
               </FAQItem>
 
               <FAQItem q="¿Cuánto cuesta operarse de cáncer de próstata en León?">
-                El costo depende de la técnica (cirugía robótica o laparoscópica), del
-                hospital, de los días de estancia y de los estudios necesarios antes de la
-                cirugía, como la resonancia magnética o el PET-PSMA. En la consulta en León se
-                revisa tu caso y se entrega un presupuesto detallado. Si tienes seguro de
+                La prostatectomía radical tiene un costo <strong>desde $300,000 MXN</strong>. El
+                monto final depende de la técnica (robótica con el sistema Da Vinci en Hospital
+                Ángeles León o laparoscópica), de los días de estancia y de los estudios
+                necesarios antes de la cirugía, como la resonancia magnética o el PET-PSMA. En la
+                consulta se revisa tu caso y se entrega un presupuesto detallado. Si tienes seguro de
                 gastos médicos mayores, muchas pólizas cubren la cirugía y se te entrega la
                 carta médica para el trámite.
               </FAQItem>
@@ -1037,7 +1059,7 @@ export default function CancerProstataContent() {
             </h3>
             <p className="font-serif text-gris-profundo mb-6">
               Si ya tienes un diagnóstico de cáncer de próstata y quieres confirmar
-              que el tratamiento propuesto es el mejor para tu caso, una segunda opinión
+              que el tratamiento propuesto es el adecuado para tu caso, una segunda opinión
               con un urólogo oncólogo te ayuda a decidir con mayor tranquilidad.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">

@@ -5,7 +5,7 @@ import CancerProstataContent from "./CancerProstataContent";
 export const metadata: Metadata = {
   title: "Cáncer de Próstata en León | Cirugía Robótica — Dr. Quiroz",
   description:
-    "Urólogo oncólogo en León, Gto. Diagnóstico, estadificación y prostatectomía robótica de mínima invasión. Agende su valoración con el Dr. Quiroz Compeán.",
+    "Urólogo oncólogo en León, Gto. Diagnóstico, estadificación y prostatectomía robótica Da Vinci en Hospital Ángeles León. Agenda tu valoración con el Dr. Quiroz.",
   keywords: [
     "cáncer de próstata León",
     "cáncer de próstata Guanajuato",
@@ -29,11 +29,13 @@ export const metadata: Metadata = {
     "gleason próstata León",
     "tratamiento cáncer próstata sin cirugía León",
     "oncología urológica León",
+    "costo prostatectomía León",
+    "qué significa gleason próstata",
   ],
   openGraph: {
     title: "Cáncer de Próstata en León | Dr. Quiroz Compeán",
     description:
-      "Especialista en cáncer de próstata en León, Gto. Prostatectomía robótica con cirugía mínimamente invasiva. Consulta en Hospital Ángeles León.",
+      "Especialista en cáncer de próstata en León, Gto. Prostatectomía robótica de mínima invasión. Consulta en Hospital Ángeles León y Christus Muguerza Altagracia.",
     url: "https://urologiaroboticaleon.com/cancer-prostata",
     siteName: "Urología Robótica León",
     images: [
@@ -68,7 +70,7 @@ const faqSchema = {
       name: "¿A qué edad debo empezar a hacerme la prueba de antígeno prostático (PSA)?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Se recomienda iniciar la detección con PSA a partir de los 50 años en hombres de riesgo promedio. Si tiene antecedentes familiares de primer grado o es de ascendencia afroamericana, se recomienda desde los 40-45 años. Consulte con el Dr. Quiroz para una evaluación personalizada.",
+        text: "Se recomienda iniciar la detección con PSA a partir de los 50 años en hombres de riesgo promedio. Si tienes antecedentes familiares de primer grado o eres de ascendencia africana, se recomienda desde los 40-45 años. Consulta con el Dr. Quiroz para una evaluación personalizada.",
       },
     },
     {
@@ -116,7 +118,7 @@ const faqSchema = {
       name: "¿Puedo curarme del cáncer de próstata?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. Cuando se detecta en etapa localizada, la tasa de supervivencia a 5 años supera el 98%. Con el tratamiento adecuado —cirugía robótica, radioterapia o vigilancia activa— la mayoría de los hombres viven una vida plena. La clave es la detección temprana mediante PSA y una evaluación urológica oportuna.",
+        text: "En la mayoría de los casos detectados en etapa localizada, sí: la cirugía robótica o la radioterapia tienen intención curativa, y la supervivencia a 5 años supera el 98%. En los cánceres de bajo riesgo, la vigilancia activa evita tratamientos innecesarios y permite tratar a tiempo si la enfermedad avanza. La clave es la detección temprana mediante PSA y una evaluación urológica oportuna.",
       },
     },
     {
@@ -140,7 +142,7 @@ const faqSchema = {
       name: "¿La biopsia de próstata es dolorosa?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Se realiza con anestesia local o sedación y la molestia es tolerable para la gran mayoría de los pacientes. Dura 15-20 minutos y se guía por ultrasonido y, cuando hay resonancia, con fusión cognitiva. Puede haber molestias leves posteriores —pequeñas cantidades de sangre en orina o semen— que se resuelven en días.",
+        text: "Se realiza con sedación a cargo de un anestesiólogo, así que durante el procedimiento estás cómodo. Dura 15-20 minutos y se guía por ultrasonido y, cuando hay resonancia, con fusión cognitiva. Puede haber molestias leves posteriores —pequeñas cantidades de sangre en orina o semen— que se resuelven en días.",
       },
     },
     {
@@ -149,6 +151,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Una biopsia negativa no descarta el cáncer al 100%. En ese escenario se evalúa con resonancia magnética multiparamétrica (si no se hizo antes de la biopsia), biopsia de fusión dirigida a zonas sospechosas y seguimiento estrecho del PSA. Lo importante es no abandonar el seguimiento mientras el PSA permanezca elevado.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "¿Qué significa el Gleason (grupo ISUP) de mi biopsia?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Es la calificación que da el patólogo según qué tan distintas se ven las células del cáncer comparadas con las normales. El Gleason suma los dos patrones más frecuentes (por ejemplo, 3+4=7) y hoy se acompaña del grupo ISUP, del 1 al 5: el grupo 1 (Gleason 6) es de bajo grado y crecimiento lento, y a menudo candidato a vigilancia activa; los grupos 2 y 3 (Gleason 3+4 y 4+3) son intermedios; los grupos 4 y 5 (Gleason 8 a 10) son de alto grado. Se interpreta junto con el antígeno prostático, la etapa y cuántas muestras salieron positivas para definir el riesgo y el tratamiento.",
       },
     },
     {
@@ -180,7 +190,7 @@ const faqSchema = {
       name: "¿Los seguros médicos cubren el tratamiento del cáncer de próstata?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Muchos seguros de gastos médicos mayores cubren el diagnóstico y el tratamiento, incluida la cirugía robótica según la póliza. Se te entrega una carta médica detallando la indicación para el trámite con tu aseguradora. Te recomendamos verificar tu cobertura específica antes de iniciar el proceso.",
+        text: "Muchos seguros de gastos médicos mayores cubren el diagnóstico y el tratamiento, incluida la cirugía robótica según la póliza. Trabajamos con las principales aseguradoras, como GNP, AXA, MetLife, Monterrey New York Life y Bupa. La consulta se paga en consultorio con factura e informe médico para reembolso; la cirugía puede ser por pago directo con aseguradoras en convenio (carta pase) o por reembolso, sujeto a autorización y a las condiciones de cada póliza. Se te entrega una carta médica detallando la indicación para el trámite. Ver todas las aseguradoras →",
       },
     },
     {
@@ -204,7 +214,7 @@ const faqSchema = {
       name: "¿Cuánto cuesta operarse de cáncer de próstata en León?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "El costo depende de la técnica (cirugía robótica o laparoscópica), del hospital, de los días de estancia y de los estudios necesarios antes de la cirugía, como la resonancia magnética o el PET-PSMA. En la consulta en León se revisa tu caso y se entrega un presupuesto detallado. Si tienes seguro de gastos médicos mayores, muchas pólizas cubren la cirugía y se te entrega la carta médica para el trámite.",
+        text: "La prostatectomía radical tiene un costo desde $300,000 MXN. El monto final depende de la técnica (robótica con el sistema Da Vinci en Hospital Ángeles León o laparoscópica), de los días de estancia y de los estudios necesarios antes de la cirugía, como la resonancia magnética o el PET-PSMA. En la consulta se revisa tu caso y se entrega un presupuesto detallado. Si tienes seguro de gastos médicos mayores, muchas pólizas cubren la cirugía y se te entrega la carta médica para el trámite.",
       },
     },
   ],
@@ -240,7 +250,7 @@ const medicalConditionSchema = {
     "Carcinoma prostático",
   ],
   description:
-    "Tumor maligno originado en la glándula prostática. Es el cáncer más frecuente en hombres mexicanos. Cuando se detecta en etapa localizada, la tasa de supervivencia supera el 98%.",
+    "Tumor maligno originado en la glándula prostática. Es el cáncer más frecuente en hombres mexicanos y la primera causa de muerte por cáncer en hombres en México (GLOBOCAN 2022; INEGI). Cuando se detecta en etapa localizada, la tasa de supervivencia supera el 98%.",
   code: {
     "@type": "MedicalCode",
     code: "C61",
@@ -250,7 +260,7 @@ const medicalConditionSchema = {
     { "@type": "MedicalRiskFactor", name: "Edad mayor de 50 años" },
     { "@type": "MedicalRiskFactor", name: "Antecedentes familiares de cáncer de próstata" },
     { "@type": "MedicalRiskFactor", name: "Mutaciones BRCA1/BRCA2" },
-    { "@type": "MedicalRiskFactor", name: "Dieta alta en grasas animales y obesidad" },
+    { "@type": "MedicalRiskFactor", name: "Obesidad" },
   ],
   possibleTreatment: [
     { "@type": "MedicalTherapy", name: "Prostatectomía robótica" },

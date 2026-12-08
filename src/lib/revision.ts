@@ -10,7 +10,7 @@ export const REVISIONES: Record<string, string> = {
   "/balanitis": "2026-11-07",
   "/biopsia-de-prostata": "2026-11-17",
   "/calculos-renales": "2026-11-20",
-  "/cancer-prostata": "2026-11-17",
+  "/cancer-prostata": "2026-12-08",
   "/cancer-prostata-avanzado": "2026-11-17",
   "/cancer-renal": "2026-11-17",
   "/cancer-testicular": "2026-11-07",
