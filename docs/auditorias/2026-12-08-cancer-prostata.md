@@ -59,5 +59,15 @@
    con radioligandos dirigidos a PSMA (lutecio-177)".
 5. Emojis de la sección de cirugía robótica: marcarlos como decorativos para lectores de pantalla.
 
-## Decisiones del Dr.
-_Pendiente._
+## Decisiones del Dr. (8 dic 2026)
+- Sección A (11 errores): aplicada.
+- B1: "primera causa de muerte por cáncer en hombres en México", citando GLOBOCAN 2022 e INEGI.
+- B2: se deja "1 de cada 8 hombres".
+- B3: "~95%" sin fuente → "la gran mayoría".
+- B4: prostatectomía robótica con Da Vinci en Hospital Ángeles León.
+- B5: factor de riesgo reescrito como "obesidad y estilo de vida".
+- C1: FAQ del Gleason/ISUP (19 FAQs).
+- C2: costo de la prostatectomía desde $300,000 MXN.
+- C3: title pendiente (se le explicó al Dr.). La OG ya menciona Muguerza.
+- C4 y C5: aplicados.
+- Fecha de revisión en revision.ts: 2026-12-08.
