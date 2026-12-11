@@ -39,7 +39,11 @@ días de Muguerza asignados a Ángeles — corregido Oct 2026.)
 - **Fuentes:** Plus Jakarta Sans (`font-sans`) + Lora (`font-serif`)
 - **Iconos:** lucide-react
 - **Animaciones:** framer-motion (solo en páginas interiores)
-- **Analytics:** Google Analytics G-FFEFH848TS
+- **Analytics:** Google Analytics G-FFEFH848TS, cargado con gtag.js en `layout.tsx` (sin GTM)
+- **Google Ads:** etiqueta base AW-18356232377 (dic 2026), una línea `gtag('config', …)` junto a la de GA4;
+  **no agregar otro cargador gtag.js**. Las conversiones de Ads se importan desde GA4 (`click_whatsapp`,
+  `conversion_contact`): no crear un evento de Ads paralelo para el clic de WhatsApp sin revisar antes
+  la acción de conversión existente, o se cuenta doble.
 
 ## Tokens de diseño (globals.css)
 ```

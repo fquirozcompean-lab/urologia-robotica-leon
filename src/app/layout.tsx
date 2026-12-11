@@ -264,6 +264,8 @@ export default function RootLayout({
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-FFEFH848TS', { page_path: window.location.pathname });
+            // Etiqueta base de Google Ads (dic 2026). Usa el mismo gtag.js de GA4: no duplicar el cargador.
+            gtag('config', 'AW-18356232377');
           `}
         </Script>
       </head>
