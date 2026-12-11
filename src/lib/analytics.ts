@@ -37,6 +37,10 @@ export function trackEvent(
   });
 }
 
+// Marca que la visita a /gracias viene de un envío real del formulario de /agendar.
+// Sin ella, abrir /gracias desde el historial o con "atrás" contaría como conversión.
+export const CONVERSION_PENDIENTE = "conversion_contact_pendiente";
+
 export const trackWhatsApp = (motivo: string, sede = "") =>
   trackEvent("click_whatsapp", {
     event_category: "conversion",

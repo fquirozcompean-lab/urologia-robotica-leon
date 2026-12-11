@@ -7,6 +7,7 @@ import { MapPin, Clock, Phone } from "lucide-react";
 import WAButtonConSelector from "@/components/WAButtonConSelector";
 import CallButton from "@/components/CallButton";
 import { SEDES } from "@/lib/contactos";
+import { CONVERSION_PENDIENTE } from "@/lib/analytics";
 
 const MOTIVOS = [
   "Cáncer de próstata",
@@ -86,6 +87,11 @@ export default function AgendarContent() {
       });
 
       if (res.ok) {
+        try {
+          sessionStorage.setItem(CONVERSION_PENDIENTE, "1");
+        } catch {
+          // Sin almacenamiento disponible: /gracias dispara la conversión igual (ver ConversionTracker).
+        }
         router.push("/gracias");
         return;
       }

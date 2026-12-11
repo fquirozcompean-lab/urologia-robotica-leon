@@ -463,7 +463,9 @@ componentes o páginas.
   urologoquiroz@gmail.com (EMAIL_CONTACTO) cuando el dominio esté verificado
   (bloqueado por limitación de Wix DNS)
 - Anti-spam: campo honeypot `website` (si viene lleno → 200 sin enviar)
-- Redirige a /gracias, que dispara el evento GA4 `conversion_contact` una sola vez
+- Redirige a /gracias, que dispara el evento GA4 `conversion_contact` una sola vez y **solo si la visita
+  viene de un envío real** (marca `CONVERSION_PENDIENTE` en sessionStorage que pone /agendar; dic 2026).
+  Abrir /gracias desde el historial, con "atrás" o recargando no cuenta. Sin sessionStorage se cuenta igual.
 - `conversion_contact` es la conversión principal para Google Ads (Smart Bidding)
 - /gracias tiene `robots: noindex` y NO va en el sitemap
 - Remitente actual: onboarding@resend.dev (default de Resend) — migrar a dominio
