@@ -30,6 +30,7 @@ export const ASEGURADORAS = [
   "Seguros Atlas",
   "Seguros Inbursa",
   "BBVA Seguros",
+  "Sofía Seguros",
   "Red Médica de la Universidad de Guanajuato",
 ] as const;
 
