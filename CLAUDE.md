@@ -411,7 +411,7 @@ solo se infla por calificación de cartas Pokémon; "APE" por búsquedas en ingl
 
 ## Estado de seguridad (npm audit)
 
-Última revisión: **8 diciembre 2026**.
+Última revisión: **17 diciembre 2026**.
 
 | Fecha | Antes | Después | Acción |
 |---|---|---|---|
@@ -420,6 +420,7 @@ solo se infla por calificación de cartas Pokémon; "APE" por búsquedas en ingl
 | 5 nov 2026 | 14 moderate | 8 moderate | `eslint-config-next` 15.5.2 → 16.4.5 + `eslint.config.mjs` a formato flat nativo |
 | 17 nov 2026 | 7 moderate | **0** | `npm audit fix` (solo `package-lock.json`: la cadena de @typescript-eslint publicó su corrección) |
 | 8 dic 2026 | 3 (1 critical `cross-spawn`, 1 high `tar`, 1 low `minimatch`) | **0** | `npm audit fix` + Tailwind 4.1.12 → 4.3.5 dentro de `^4` (la 4.3 ya no depende de `tar`). Solo `package-lock.json`; axe sin hallazgos en 37 rutas |
+| 17 dic 2026 | 1 moderate (`semver` en plugins de ESLint) | **0** | `npm audit fix` (solo `package-lock.json`) |
 
 **Resuelto en nov 2026:** `next` 16.2.12 → **16.4.5**. La versión anterior tenía
 avisos críticos de ejecución remota de código, entre ellos en el optimizador de
@@ -427,7 +428,7 @@ imágenes (SVG/AVIF), que corrigen 16.3.x y 16.4.1+. Con esto salieron también 
 `postcss` y `sharp` embebidos. Se subió el piso del rango en package.json para que
 un lockfile regenerado no pueda volver a una versión vulnerable.
 
-**Sin vulnerabilidades pendientes** (8 dic 2026). `npm run lint` reporta 82 errores de `react/no-unescaped-entities` (comillas en texto): solo estilo,
+**Sin vulnerabilidades pendientes** (17 dic 2026). `npm run lint` reporta 82 errores de `react/no-unescaped-entities` (comillas en texto): solo estilo,
 no afectan el build.
 
 Regla: la auditoría semanal sigue `docs/auditoria-semanal.md` (revisión técnica + una página clínica

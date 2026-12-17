@@ -36,7 +36,7 @@ commit y push con su autorización → fila en la bitácora.
 | # | Página | Estado |
 |---|---|---|
 | 1 | /cancer-prostata | Revisada 8 dic 2026 (cambios aplicados) |
-| 2 | /holep-cirugia-laser | |
+| 2 | /holep-cirugia-laser | Reporte 17 dic 2026, esperando decisiones del Dr. |
 | 3 | /hiperplasia-prostatica-benigna | |
 | 4 | /disfuncion-erectil | |
 | 5 | /infeccion-urinaria | |
@@ -71,4 +71,5 @@ commit y push con su autorización → fila en la bitácora.
 
 | Fecha | Técnica | Página | Resultado |
 |---|---|---|---|
+| 17 dic 2026 | 1 vulnerabilidad moderada (`semver`) → 0; axe 37 rutas sin hallazgos; FAQs sincronizadas | /holep-cirugia-laser | [Reporte](auditorias/2026-12-17-holep-cirugia-laser.md) |
 | 8 dic 2026 | 3 vulnerabilidades (1 crítica) → 0; axe 37 rutas sin hallazgos; FAQs sincronizadas | /cancer-prostata | [Reporte](auditorias/2026-12-08-cancer-prostata.md) |
