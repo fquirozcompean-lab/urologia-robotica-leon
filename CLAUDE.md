@@ -500,9 +500,12 @@ Si un costo cambia, actualizar todas esas ubicaciones y correr `scripts/check-fa
 ### Aseguradoras (decisión del Dr., dic 2026)
 Lista en `ASEGURADORAS` (`src/lib/contactos.ts`): GNP Seguros, AXA Seguros, MetLife México, Seguros
 Monterrey New York Life, Bupa, Allianz, Mapfre, Seguros Atlas, Seguros Inbursa, BBVA Seguros, Sofía Seguros (dic 2026) y Red Médica de la
-Universidad de Guanajuato. Misma política en ambas sedes: **consulta** con pago en consultorio, factura
-(CFDI) e informe médico para reembolso; **cirugías y procedimientos** con pago directo por convenio
-(carta pase) o reembolso. Siempre con la nota "Sujeto a autorización y a las condiciones de cada
+Universidad de Guanajuato. **El Dr. atiende a pacientes de cualquier aseguradora**: llena el informe y
+negocia con ella. Convenio formal de pago directo solo con Sofía Seguros y Red Médica UG, pero **por
+decisión del Dr. (dic 2026) no se separan en el sitio** (separarlas haría dudar a pacientes que igual
+atiende). Política en ambas sedes: **consulta** con pago en consultorio, factura (CFDI) e informe médico
+para reembolso; **cirugías y procedimientos**: "llenamos el informe y hacemos el trámite con tu
+aseguradora; según tu póliza, pago directo (carta pase) o reembolso". No prometer pago directo a todas. Siempre con la nota "Sujeto a autorización y a las condiciones de cada
 póliza". Se muestra en el home (#aseguradoras, sección Ubicaciones) y alimenta `paymentAccepted` del
 schema (`PAGO_ASEGURADORAS`). No prometer pago directo en consulta.
 

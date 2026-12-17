@@ -472,7 +472,8 @@ export default function HomeContent() {
           <div id="aseguradoras" className="mt-10 rounded-xl border-2 border-gris-premium/20 bg-white p-8">
             <h3 className="text-2xl font-bold text-petroleo font-sans">Seguros de gastos médicos</h3>
             <p className="mt-2 font-serif text-gris-profundo">
-              Trabajamos con las principales aseguradoras en ambos hospitales:
+              Atendemos a pacientes de cualquier aseguradora de gastos médicos, en ambos
+              hospitales. Entre ellas:
             </p>
             <ul className="mt-4 flex flex-wrap gap-2" aria-label="Aseguradoras">
               {ASEGURADORAS.map((a) => (
@@ -492,8 +493,8 @@ export default function HomeContent() {
               <div className="rounded-lg bg-editorial p-5">
                 <h4 className="font-sans font-semibold text-petroleo">Cirugías y procedimientos hospitalarios</h4>
                 <p className="mt-1 font-serif text-sm text-gris-profundo leading-relaxed">
-                  Pago directo con aseguradoras en convenio, mediante carta pase, o trámite por
-                  reembolso.
+                  Llenamos el informe médico y hacemos el trámite con tu aseguradora. Según tu
+                  póliza, puede ser por pago directo (carta pase) o por reembolso.
                 </p>
               </div>
             </div>

@@ -190,7 +190,7 @@ const faqSchema = {
       name: "¿Los seguros médicos cubren el tratamiento del cáncer de próstata?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Muchos seguros de gastos médicos mayores cubren el diagnóstico y el tratamiento, incluida la cirugía robótica según la póliza. Trabajamos con las principales aseguradoras, como GNP, AXA, MetLife, Monterrey New York Life y Bupa. La consulta se paga en consultorio con factura e informe médico para reembolso; la cirugía puede ser por pago directo con aseguradoras en convenio (carta pase) o por reembolso, sujeto a autorización y a las condiciones de cada póliza. Se te entrega una carta médica detallando la indicación para el trámite. Ver todas las aseguradoras →",
+        text: "Muchos seguros de gastos médicos mayores cubren el diagnóstico y el tratamiento, incluida la cirugía robótica según la póliza. Atendemos a pacientes de cualquier aseguradora, como GNP, AXA, MetLife, Monterrey New York Life y Bupa. La consulta se paga en consultorio con factura e informe médico para reembolso; en la cirugía llenamos el informe médico y hacemos el trámite con tu aseguradora: según tu póliza, puede ser por pago directo (carta pase) o por reembolso, sujeto a autorización y a las condiciones de cada póliza. Se te entrega una carta médica detallando la indicación para el trámite. Ver todas las aseguradoras →",
       },
     },
     {
