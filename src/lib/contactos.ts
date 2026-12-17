@@ -22,6 +22,7 @@ export const RESENA_MUGUERZA = "https://g.page/r/CWyF-9f5xcThEBM/review";
 export const ASEGURADORAS = [
   "GNP Seguros",
   "AXA Seguros",
+  "Sofía Seguros",
   "MetLife México",
   "Seguros Monterrey New York Life",
   "Bupa",
@@ -30,7 +31,6 @@ export const ASEGURADORAS = [
   "Seguros Atlas",
   "Seguros Inbursa",
   "BBVA Seguros",
-  "Sofía Seguros",
   "Red Médica de la Universidad de Guanajuato",
 ] as const;
 
