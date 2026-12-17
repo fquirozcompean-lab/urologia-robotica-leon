@@ -152,7 +152,7 @@ export default function HoLEPContent() {
                 <strong className="font-sans text-petroleo">
                   HoLEP (Holmium Laser Enucleation of the Prostate)
                 </strong>{" "}
-                es la técnica láser más avanzada para el tratamiento de la hiperplasia
+                es una técnica láser de referencia para el tratamiento de la hiperplasia
                 prostática benigna (próstata crecida).
               </p>
               <p className="mb-6">
@@ -184,7 +184,7 @@ export default function HoLEPContent() {
                   },
                   {
                     title: "Resultados duraderos",
-                    desc: "Tasa de reoperación <2% a 10 años — la más baja de todas las técnicas",
+                    desc: "Tasa de reoperación <2% a 10 años — de las más bajas entre las técnicas",
                   },
                   {
                     title: "Sin cicatrices externas",
@@ -192,7 +192,7 @@ export default function HoLEPContent() {
                   },
                   {
                     title: "Análisis patológico completo",
-                    desc: "El tejido se conserva para descartar cáncer oculto (10-15% de casos)",
+                    desc: "El tejido se conserva para descartar cáncer oculto (≈5-15% de casos, casi siempre de bajo riesgo)",
                   },
                 ].map((item) => (
                   <div
@@ -228,10 +228,10 @@ export default function HoLEPContent() {
             className="rounded-2xl shadow-2xl overflow-hidden border-2 border-acero/20 max-w-4xl mx-auto"
           >
             <Image
-              src="/holep/holep-vs-turp.png"
+              src="/holep/holep-vs-turp.webp"
               alt="Comparación HoLEP vs TURP cirugía convencional de próstata"
-              width={1200}
-              height={700}
+              width={1800}
+              height={1311}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 900px"
               className="w-full h-auto"
             />
@@ -260,7 +260,7 @@ export default function HoLEPContent() {
             </video>
             <p className="text-center text-gris-profundo font-serif mt-4 text-sm">
               Dr. Alejandro Quiroz realizando cirugía HoLEP con láser de holmium. Procedimiento
-              mínimamente invasivo, alta precisión y excelentes resultados funcionales.
+              mínimamente invasivo y de alta precisión.
             </p>
           </motion.div>
         </Section>
@@ -310,7 +310,7 @@ export default function HoLEPContent() {
                 title: "Recuperación Rápida",
                 desc: "Alta: 24-48h. Sonda: 1-2 días.",
                 highlight:
-                  "Retorno a actividades en 1-2 semanas vs. 4-6 semanas en cirugía abierta.",
+                  "Retorno a actividades ligeras en 1-2 semanas vs. 4-6 semanas en cirugía abierta.",
               },
               {
                 icon: (
@@ -323,7 +323,7 @@ export default function HoLEPContent() {
                 ),
                 title: "Resultados Duraderos",
                 desc: "Elimina completamente el tejido obstructivo.",
-                highlight: "Tasa de reoperación <2% a 10 años — la más baja de todas las técnicas.",
+                highlight: "Tasa de reoperación <2% a 10 años — de las más bajas entre las técnicas.",
               },
               {
                 icon: (
@@ -337,7 +337,7 @@ export default function HoLEPContent() {
                 title: "Análisis Patológico Completo",
                 desc: "El tejido extraído se conserva intacto para análisis.",
                 highlight:
-                  "Detecta cáncer oculto en 10-15% de casos no diagnosticado previamente.",
+                  "Detecta cáncer no diagnosticado previamente en ≈5-15% de los casos, casi siempre de bajo riesgo.",
               },
               {
                 icon: (
@@ -410,7 +410,7 @@ export default function HoLEPContent() {
                   ["Sangrado", "Mínimo", "Moderado", "Alto"],
                   ["Estancia hospitalaria", "1-2 días", "2-3 días", "5-7 días"],
                   ["Días con sonda", "1-2 días", "2-3 días", "5-7 días"],
-                  ["Recuperación completa", "1-2 semanas", "2-3 semanas", "4-6 semanas"],
+                  ["Regreso a actividades ligeras", "1-2 semanas", "2-3 semanas", "4-6 semanas"],
                   ["Reoperación a 10 años", "<2%", "10-15%", "5-8%"],
                   ["Análisis patológico", "Completo ✓", "Parcial", "Completo ✓"],
                   ["Sin cicatriz", "Sí ✓", "Sí ✓", "No"],
@@ -434,6 +434,38 @@ export default function HoLEPContent() {
             HoLEP combina las ventajas de la cirugía mínimamente invasiva con los resultados
             duraderos de la cirugía abierta, evitando las desventajas de ambas.
           </p>
+          <div className="mt-10 max-w-4xl mx-auto bg-editorial rounded-2xl p-6 md:p-8 border border-acero/15">
+            <h3 className="font-sans font-bold text-petroleo text-lg mb-4">
+              Antes de decidir la cirugía
+            </h3>
+            <ul className="grid sm:grid-cols-2 gap-3 font-serif text-sm text-gris-profundo">
+              <li>
+                <Link href="/cuestionario-ipss-prostata" className="font-sans font-semibold text-acero underline underline-offset-2 hover:text-petroleo">
+                  Cuestionario IPSS
+                </Link>{" "}
+                — mide en 2 minutos qué tanto te afectan los síntomas.
+              </li>
+              <li>
+                <Link href="/uroflujometria-leon" className="font-sans font-semibold text-acero underline underline-offset-2 hover:text-petroleo">
+                  Uroflujometría
+                </Link>{" "}
+                — el estudio que mide la fuerza del chorro antes y después de operar.
+              </li>
+              <li>
+                <Link href="/medicamentos-prostata" className="font-sans font-semibold text-acero underline underline-offset-2 hover:text-petroleo">
+                  Medicamentos para la próstata
+                </Link>{" "}
+                — el primer paso cuando los síntomas son leves o moderados.
+              </li>
+              <li>
+                <Link href="/rezum-prostata" className="font-sans font-semibold text-acero underline underline-offset-2 hover:text-petroleo">
+                  Rezum (vapor de agua)
+                </Link>{" "}
+                — opción para próstatas chicas a medianas que preserva la eyaculación en la
+                mayoría de los pacientes.
+              </li>
+            </ul>
+          </div>
         </Section>
 
         {/* CANDIDATOS */}
@@ -495,7 +527,8 @@ export default function HoLEPContent() {
                 <p className="font-serif text-gris-profundo text-sm">
                   <strong className="font-sans text-petroleo">Nota importante:</strong> Durante
                   HoLEP el tejido extraído se analiza en patología. Si se detectan células
-                  cancerosas no diagnosticadas previamente (10-15% de casos), se puede realizar
+                  cancerosas no diagnosticadas previamente (≈5-15% de los casos, casi siempre de bajo
+                  riesgo), se define el seguimiento o, si hace falta,
                   tratamiento oncológico posterior.
                 </p>
               </div>
@@ -532,7 +565,7 @@ export default function HoLEPContent() {
               {
                 n: "5",
                 title: "Recuperación",
-                desc: "Sonda vesical por 1-2 días. Alta hospitalaria 24-48 horas. Retorno a actividades ligeras en 1 semana y actividades completas en 2 semanas.",
+                desc: "Sonda vesical por 1-2 días. Alta hospitalaria 24-48 horas. Actividades ligeras desde la primera semana; esfuerzo, ejercicio y relaciones sexuales a partir de las 4 semanas.",
               },
             ].map((paso) => (
               <motion.div
@@ -579,10 +612,10 @@ export default function HoLEPContent() {
               </h3>
               <div className="space-y-5 font-serif text-gris-profundo">
                 {[
-                  ["Día 1-2", "Hospitalización, sonda vesical, líquidos abundantes. Caminar desde el primer día."],
-                  ["Día 2-3", "Retiro de sonda, alta hospitalaria. Puede haber urgencia urinaria inicial (normal)."],
+                  ["Día 0-1", "Cirugía y hospitalización, sonda vesical, líquidos abundantes. Caminar desde el primer día."],
+                  ["Día 1-2", "Retiro de sonda y alta hospitalaria (24-48 h). Puede haber urgencia urinaria inicial (normal)."],
                   ["Semana 1", "Reposo relativo. Evitar esfuerzos y cargar peso. Orina puede tener sangre ligera."],
-                  ["Semana 2-4", "Retorno gradual a actividades. Mejoría progresiva de síntomas urinarios."],
+                  ["Semana 2-4", "Retorno gradual a actividades ligeras. Sin esfuerzo, ejercicio intenso ni relaciones sexuales hasta cumplir 4 semanas."],
                   ["Mes 1-3", "Mejoría completa. Flujo urinario óptimo. Evaluación con uroflujometría."],
                 ].map(([tiempo, desc]) => (
                   <div key={tiempo}>
@@ -609,6 +642,7 @@ export default function HoLEPContent() {
                 {[
                   ["Sangre en orina", "primeras 2-4 semanas (normal, se resuelve sola)"],
                   ["Urgencia urinaria", "primeras semanas (mejora gradualmente con ejercicios de Kegel)"],
+                  ["Escapes leves de orina", "al toser o hacer esfuerzo en las primeras semanas (temporal, mejora con ejercicios de Kegel)"],
                   ["Ardor al orinar", "primeros días (temporal, controlado con medicamento)"],
                   ["Eyaculación retrógrada", "semen va a vejiga — no afecta orgasmo ni erección"],
                 ].map(([bold, rest]) => (
@@ -805,8 +839,9 @@ export default function HoLEPContent() {
               honorarios médicos, hospital, anestesia, uso del láser y análisis patológico.
             </p>
             <p className="font-serif text-gris-profundo leading-relaxed mt-3">
-              Muchos seguros de gastos médicos cubren HoLEP: te entregamos la carta médica con
-              la indicación para tu aseguradora.
+              Atendemos a pacientes de cualquier aseguradora: llenamos el informe médico y hacemos
+              el trámite con tu aseguradora. Según tu póliza, puede ser por pago directo (carta
+              pase) o por reembolso. Sujeto a autorización y a las condiciones de cada póliza.
             </p>
             <div className="mt-6 flex justify-center">
               <WASelectorLink
@@ -845,7 +880,7 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿Tendré incontinencia urinaria después?",
-                a: "Incontinencia permanente es rara (<1%). Puede haber urgencia urinaria las primeras semanas — mejora gradualmente. Los ejercicios de Kegel ayudan. El esfínter urinario externo se preserva durante la cirugía.",
+                a: "La incontinencia permanente es rara (<1%). En las primeras semanas puede haber urgencia urinaria y, en algunos pacientes, escapes leves al toser o hacer esfuerzo (incontinencia de esfuerzo temporal); en la mayoría mejora en semanas a pocos meses. Los ejercicios de Kegel ayudan. El esfínter urinario externo se preserva durante la cirugía.",
               },
               {
                 q: "¿Afectará mi función sexual?",
@@ -865,35 +900,39 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿Cuándo veré mejoría en síntomas?",
-                a: "Mejoría inmediata después de retirar la sonda (día 2-3). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses.",
+                a: "Mejoría inmediata después de retirar la sonda (día 1-2). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses.",
               },
               {
                 q: "¿Necesitaré otra cirugía en el futuro?",
-                a: "HoLEP tiene la tasa de reoperación más baja de todas las técnicas: <2% a 10 años vs 10-15% de TURP. Esto es porque HoLEP elimina completamente el tejido obstructivo.",
+                a: "HoLEP tiene una de las tasas de reoperación más bajas entre las técnicas: <2% a 10 años vs 10-15% de TURP. Esto es porque HoLEP elimina completamente el tejido obstructivo.",
               },
               {
                 q: "¿HoLEP puede detectar cáncer de próstata?",
-                a: "Sí. El tejido extraído se analiza en patología. En 10-15% de casos se detecta cáncer no diagnosticado previamente. Si se encuentra, se puede realizar tratamiento oncológico posterior (cirugía robótica, radioterapia).",
+                a: "Sí. El tejido extraído se analiza en patología. En aproximadamente 5-15% de los casos se detecta cáncer no diagnosticado previamente, casi siempre de bajo riesgo. Si se encuentra, se define el seguimiento o, si hace falta, un tratamiento oncológico posterior (cirugía robótica, radioterapia).",
               },
               {
                 q: "¿Cuánto cuesta HoLEP en León?",
-                a: "La cirugía HoLEP con el Dr. Alejandro Quiroz tiene un costo desde $90,000 MXN. El monto final depende del tamaño de la próstata, los días de estancia y el hospital; en consulta se entrega una cotización personalizada que detalla honorarios médicos, hospital, anestesia, uso del láser y análisis patológico. Algunos seguros médicos cubren HoLEP.",
+                a: "La cirugía HoLEP con el Dr. Alejandro Quiroz tiene un costo desde $90,000 MXN. El monto final depende del tamaño de la próstata, los días de estancia y el hospital; en consulta se entrega una cotización personalizada que detalla honorarios médicos, hospital, anestesia, uso del láser y análisis patológico. Si tienes seguro de gastos médicos, hacemos el trámite con tu aseguradora.",
               },
               {
                 q: "¿Los seguros médicos cubren HoLEP?",
-                a: "Muchos seguros sí lo cubren como tratamiento estándar para HPB. Se recomienda verificar cobertura con la aseguradora antes del procedimiento. Llevamos carta médica detallando la indicación.",
+                a: "Muchos seguros de gastos médicos la cubren como tratamiento estándar del crecimiento prostático. Atendemos a pacientes de cualquier aseguradora: llenamos el informe médico y hacemos el trámite; según tu póliza, puede ser por pago directo (carta pase) o por reembolso. Sujeto a autorización y a las condiciones de cada póliza.",
               },
               {
                 q: "¿Qué diferencia HoLEP de otros láseres (GreenLight, Thulium)?",
                 a: "La enucleación, ya sea con láser de holmio (HoLEP) o de tulio (ThuLEP o ThuFLEP), extrae el tejido obstructivo completo: permite analizar todo el tejido en patología y tratar próstatas de cualquier tamaño. La vaporización (GreenLight o tulio en modo de vaporización) destruye el tejido, deja menos muestra para patología y es más limitada en próstatas grandes. HoLEP es la técnica de enucleación con más seguimiento a largo plazo. El Dr. Quiroz realiza enucleación con láser de holmio y con láser de fibra de tulio.",
               },
               {
+                q: "¿HoLEP o Rezum: cuál me conviene?",
+                a: "Depende sobre todo del tamaño de la próstata y de tus prioridades. Rezum (vapor de agua) es una opción para próstatas chicas a medianas: es ambulatorio y en la mayoría de los pacientes preserva la eyaculación, aunque la mejoría tarda algunas semanas y la sonda se queda unos días. HoLEP sirve para próstatas de cualquier tamaño, sobre todo las grandes: retira todo el tejido que obstruye y tiene muy baja tasa de reoperación, pero la mayoría de los pacientes queda con eyaculación retrógrada. En consulta, con ultrasonido y uroflujometría, definimos cuál te conviene.",
+              },
+              {
                 q: "¿Tengo que venir a León para el procedimiento?",
-                a: "Sí, la cirugía se realiza en Hospital Ángeles León. Para pacientes foráneos: consulta inicial puede ser por videollamada, cirugía presencial, seguimiento mixto. Estadía en León: 3-4 días.",
+                a: "Sí, la cirugía se realiza en Hospital Ángeles León o en Hospital Christus Muguerza Altagracia. Para pacientes foráneos, la consulta inicial puede ser por videollamada; la cirugía es presencial y el seguimiento puede ser mixto. Estadía en León: 3-4 días.",
               },
               {
                 q: "¿Por qué elegir al Dr. Quiroz para HoLEP?",
-                a: "Formación en centros de excelencia (Hospital Albert Einstein Brasil, Instituto Nacional de Cancerología), certificado por el Consejo Mexicano de Urología, experiencia en cirugía mínimamente invasiva, enfoque en preservación de función y seguimiento integral personalizado.",
+                a: "Especialidad en Urología (INCMNSZ-UNAM), alta especialidad en Urología Oncológica (INCan) y posgrado en Cirugía Robótica (Hospital Israelita Albert Einstein, Brasil); certificado por el Consejo Nacional Mexicano de Urología. Es profesor titular de la residencia de Urología del Hospital General de León, donde su equipo presentó una serie de 177 enucleaciones con láser de fibra de tulio. Enfoque en preservación de función y seguimiento personalizado.",
               },
             ].map((item) => (
               <FAQItem key={item.q} q={item.q}>
@@ -918,8 +957,8 @@ export default function HoLEPContent() {
               </h2>
               <p className="font-serif text-gris-profundo leading-relaxed mb-4">
                 El <strong className="font-sans">Dr. Alejandro Quiroz Compeán</strong> es
-                urólogo certificado con alta especialidad en Urología Oncológica y Cirugía
-                Robótica. Su formación en centros de excelencia internacionales le otorga el
+                urólogo certificado con alta especialidad en Urología Oncológica y posgrado en
+                Cirugía Robótica. Su formación en centros de excelencia internacionales le otorga el
                 dominio técnico necesario para HoLEP en próstatas de cualquier tamaño. Es
                 profesor titular de la residencia de Urología del Hospital General de León, donde
                 su equipo presentó una serie de 177 enucleaciones con láser de fibra de tulio.

@@ -133,7 +133,7 @@ const faqSchema = {
       name: "¿Tendré incontinencia urinaria después?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Incontinencia permanente es rara (<1%). Puede haber urgencia urinaria las primeras semanas — mejora gradualmente. Los ejercicios de Kegel ayudan. El esfínter urinario externo se preserva durante la cirugía.",
+        text: "La incontinencia permanente es rara (<1%). En las primeras semanas puede haber urgencia urinaria y, en algunos pacientes, escapes leves al toser o hacer esfuerzo (incontinencia de esfuerzo temporal); en la mayoría mejora en semanas a pocos meses. Los ejercicios de Kegel ayudan. El esfínter urinario externo se preserva durante la cirugía.",
       },
     },
     {
@@ -173,7 +173,7 @@ const faqSchema = {
       name: "¿Cuándo veré mejoría en síntomas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mejoría inmediata después de retirar la sonda (día 2-3). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses.",
+        text: "Mejoría inmediata después de retirar la sonda (día 1-2). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses.",
       },
     },
     {
@@ -181,7 +181,7 @@ const faqSchema = {
       name: "¿Necesitaré otra cirugía en el futuro?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HoLEP tiene la tasa de reoperación más baja de todas las técnicas: <2% a 10 años vs 10-15% de TURP. Esto es porque HoLEP elimina completamente el tejido obstructivo.",
+        text: "HoLEP tiene una de las tasas de reoperación más bajas entre las técnicas: <2% a 10 años vs 10-15% de TURP. Esto es porque HoLEP elimina completamente el tejido obstructivo.",
       },
     },
     {
@@ -189,7 +189,7 @@ const faqSchema = {
       name: "¿HoLEP puede detectar cáncer de próstata?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. El tejido extraído se analiza en patología. En 10-15% de casos se detecta cáncer no diagnosticado previamente. Si se encuentra, se puede realizar tratamiento oncológico posterior (cirugía robótica, radioterapia).",
+        text: "Sí. El tejido extraído se analiza en patología. En aproximadamente 5-15% de los casos se detecta cáncer no diagnosticado previamente, casi siempre de bajo riesgo. Si se encuentra, se define el seguimiento o, si hace falta, un tratamiento oncológico posterior (cirugía robótica, radioterapia).",
       },
     },
     {
@@ -197,7 +197,7 @@ const faqSchema = {
       name: "¿Cuánto cuesta HoLEP en León?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "La cirugía HoLEP con el Dr. Alejandro Quiroz tiene un costo desde $90,000 MXN. El monto final depende del tamaño de la próstata, los días de estancia y el hospital; en consulta se entrega una cotización personalizada que detalla honorarios médicos, hospital, anestesia, uso del láser y análisis patológico. Algunos seguros médicos cubren HoLEP.",
+        text: "La cirugía HoLEP con el Dr. Alejandro Quiroz tiene un costo desde $90,000 MXN. El monto final depende del tamaño de la próstata, los días de estancia y el hospital; en consulta se entrega una cotización personalizada que detalla honorarios médicos, hospital, anestesia, uso del láser y análisis patológico. Si tienes seguro de gastos médicos, hacemos el trámite con tu aseguradora.",
       },
     },
     {
@@ -205,7 +205,7 @@ const faqSchema = {
       name: "¿Los seguros médicos cubren HoLEP?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Muchos seguros sí lo cubren como tratamiento estándar para HPB. Se recomienda verificar cobertura con la aseguradora antes del procedimiento. Llevamos carta médica detallando la indicación.",
+        text: "Muchos seguros de gastos médicos la cubren como tratamiento estándar del crecimiento prostático. Atendemos a pacientes de cualquier aseguradora: llenamos el informe médico y hacemos el trámite; según tu póliza, puede ser por pago directo (carta pase) o por reembolso. Sujeto a autorización y a las condiciones de cada póliza.",
       },
     },
     {
@@ -218,10 +218,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
+      name: "¿HoLEP o Rezum: cuál me conviene?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Depende sobre todo del tamaño de la próstata y de tus prioridades. Rezum (vapor de agua) es una opción para próstatas chicas a medianas: es ambulatorio y en la mayoría de los pacientes preserva la eyaculación, aunque la mejoría tarda algunas semanas y la sonda se queda unos días. HoLEP sirve para próstatas de cualquier tamaño, sobre todo las grandes: retira todo el tejido que obstruye y tiene muy baja tasa de reoperación, pero la mayoría de los pacientes queda con eyaculación retrógrada. En consulta, con ultrasonido y uroflujometría, definimos cuál te conviene.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "¿Tengo que venir a León para el procedimiento?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí, la cirugía se realiza en Hospital Ángeles León. Para pacientes foráneos: consulta inicial puede ser por videollamada, cirugía presencial, seguimiento mixto. Estadía en León: 3-4 días.",
+        text: "Sí, la cirugía se realiza en Hospital Ángeles León o en Hospital Christus Muguerza Altagracia. Para pacientes foráneos, la consulta inicial puede ser por videollamada; la cirugía es presencial y el seguimiento puede ser mixto. Estadía en León: 3-4 días.",
       },
     },
     {
@@ -229,7 +237,7 @@ const faqSchema = {
       name: "¿Por qué elegir al Dr. Quiroz para HoLEP?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Formación en centros de excelencia (Hospital Albert Einstein Brasil, Instituto Nacional de Cancerología), certificado por el Consejo Mexicano de Urología, experiencia en cirugía mínimamente invasiva, enfoque en preservación de función y seguimiento integral personalizado.",
+        text: "Especialidad en Urología (INCMNSZ-UNAM), alta especialidad en Urología Oncológica (INCan) y posgrado en Cirugía Robótica (Hospital Israelita Albert Einstein, Brasil); certificado por el Consejo Nacional Mexicano de Urología. Es profesor titular de la residencia de Urología del Hospital General de León, donde su equipo presentó una serie de 177 enucleaciones con láser de fibra de tulio. Enfoque en preservación de función y seguimiento personalizado.",
       },
     },
   ],

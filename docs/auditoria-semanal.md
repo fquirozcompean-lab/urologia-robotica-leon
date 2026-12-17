@@ -36,7 +36,7 @@ commit y push con su autorización → fila en la bitácora.
 | # | Página | Estado |
 |---|---|---|
 | 1 | /cancer-prostata | Revisada 8 dic 2026 (cambios aplicados) |
-| 2 | /holep-cirugia-laser | Reporte 17 dic 2026, esperando decisiones del Dr. |
+| 2 | /holep-cirugia-laser | Revisada 17 dic 2026 |
 | 3 | /hiperplasia-prostatica-benigna | |
 | 4 | /disfuncion-erectil | |
 | 5 | /infeccion-urinaria | |

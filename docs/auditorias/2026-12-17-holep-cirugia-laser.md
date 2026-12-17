@@ -46,5 +46,17 @@
    El video pesa 9.6 MB pero carga solo al darle play.
 3. **Title de 75 caracteres** (Google corta ~60). Sin cambiar mientras el Dr. no lo decida.
 
-## Decisiones del Dr.
-_Pendiente._
+## Decisiones del Dr. (17 dic 2026)
+- **A (1-9):** aplicar todas.
+- **B1:** bajar a "≈5-15%, casi siempre de bajo riesgo" (4 lugares + schema).
+- **B2:** dejar ">90%" de eyaculación retrógrada.
+- **B3:** agregar la incontinencia de esfuerzo temporal (FAQ y "Qué esperar").
+- **B4:** HoLEP en **ambas sedes** (Ángeles y Christus Muguerza).
+- **B5:** sí ofrece consulta inicial por videollamada a foráneos.
+- **B6:** el video es del Dr. con láser de holmio.
+- **C1:** FAQ "¿HoLEP o Rezum: cuál me conviene?" agregada (18 FAQs).
+- **C2:** imagen a WebP 1800 px: 3.85 MB → 152 KB; PNG retirado.
+- **C3:** title sin cambios.
+
+Aplicado el 17 dic 2026: fecha de revisión 2026-12-17, FAQs sincronizadas, build y axe sin hallazgos.
+Bloque nuevo "Antes de decidir la cirugía" con enlaces a IPSS, uroflujometría, medicamentos y Rezum.
