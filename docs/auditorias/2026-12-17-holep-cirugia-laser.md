@@ -60,3 +60,15 @@
 
 Aplicado el 17 dic 2026: fecha de revisión 2026-12-17, FAQs sincronizadas, build y axe sin hallazgos.
 Bloque nuevo "Antes de decidir la cirugía" con enlaces a IPSS, uroflujometría, medicamentos y Rezum.
+
+### Ajustes finales (23 dic 2026) y publicación
+- Cáncer incidental: "muchos de estos tumores son de bajo riesgo, aunque cada hallazgo requiere una
+  valoración individualizada".
+- Eyaculación retrógrada: "aproximadamente 9 de cada 10 pacientes tras HoLEP convencional", con enlace
+  al folleto de pacientes de BAUS (https://www.baus.org.uk/_userfiles/pages/files/Patients/Leaflets/HoLEP.pdf).
+- Serie ThuFLEP: 177 pacientes operados (143 analizados), autores Varela Barraza O, Sánchez Vázquez LG,
+  Quiroz Compeán A; Congreso SMU 2026. El resumen no está publicado: la referencia verificable es la
+  ficha del trabajo en #experiencia y la publicación de Instagram.
+- Tiempos de recuperación marcados como orientativos. Fecha de revisión 2026-12-23.
+- En vivo el 23 dic 2026 a las 10:37:31. Producción: 18 FAQs = schema, 14 enlaces internos con 200,
+  ancla #experiencia correcta, axe escritorio y móvil sin hallazgos.
