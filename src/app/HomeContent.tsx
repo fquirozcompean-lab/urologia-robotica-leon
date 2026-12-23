@@ -42,7 +42,7 @@ export default function HomeContent() {
     <main className="min-h-screen">
 
       {/* ===== HERO ===== */}
-      <section className="relative bg-petroleo text-editorial min-h-[70vh] flex items-center px-4 py-20">
+      <section className="relative bg-petroleo text-editorial flex items-center px-4 py-10 md:py-14">
         <div className="max-w-7xl mx-auto w-full">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
@@ -59,16 +59,10 @@ export default function HomeContent() {
                 Urólogo oncólogo con alta especialidad en cáncer de próstata, riñón y vejiga
               </h2>
 
-              <p className="text-lg md:text-xl mb-4 font-serif text-editorial/90 leading-relaxed">
-                El Dr. Alejandro Quiroz Compeán brinda atención integral en padecimientos urológicos
-                —próstata, cálculos renales, infecciones urinarias y salud sexual—, con alta
-                especialidad en Urología Oncológica (INCan) y formación en cirugía robótica en el
-                Hospital Israelita Albert Einstein, São Paulo. Certificado por CONAMEU. Consulta en Hospital Ángeles León
-                y Christus Muguerza Altagracia.
-              </p>
-
-              <p className="text-lg md:text-xl mb-10 font-serif italic text-dorado">
-                Precisión que inspira confianza
+              <p className="text-base md:text-xl mb-8 font-serif text-editorial/90 leading-relaxed">
+                El Dr. Alejandro Quiroz Compeán atiende padecimientos de próstata, cálculos renales,
+                infecciones urinarias y salud sexual, y se especializa en cáncer urológico. Consulta
+                en Hospital Ángeles León y Christus Muguerza Altagracia.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
@@ -90,10 +84,11 @@ export default function HomeContent() {
               </div>
 
               <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-editorial/70 justify-center lg:justify-start font-sans">
-                <span>C.P. 8860892</span><span>·</span>
-                <span>C.E. 12465195</span><span>·</span>
+                <span>Alta especialidad INCan</span><span>·</span>
+                <span>Cirugía robótica, Einstein São Paulo</span><span>·</span>
                 <span>Certificado CONAMEU</span><span>·</span>
-                <span>Hosp. Ángeles León · Hosp. Christus Muguerza</span>
+                <span>C.P. 8860892</span><span>·</span>
+                <span>C.E. 12465195</span>
               </div>
             </div>
 
@@ -148,10 +143,10 @@ export default function HomeContent() {
               <span className="text-xs text-acero font-medium font-sans mt-3 inline-block group-hover:underline">Ver información →</span>
             </Link>
 
-            <Link href="#especialidades" className="group block bg-editorial rounded-xl p-5 border-2 border-gris-premium/15 hover:border-acero hover:shadow-lg transition-all duration-300">
-              <h2 className="font-bold text-petroleo font-sans text-[15px] mb-1">Cirugía robótica urológica</h2>
-              <p className="text-xs text-gris-profundo font-serif leading-relaxed">Prostatectomía, nefrectomía y cistectomía Da Vinci.</p>
-              <span className="text-xs text-acero font-medium font-sans mt-3 inline-block group-hover:underline">Ver especialidades →</span>
+            <Link href="/segunda-opinion-oncologica" className="group block bg-editorial rounded-xl p-5 border-2 border-gris-premium/15 hover:border-acero hover:shadow-lg transition-all duration-300">
+              <h2 className="font-bold text-petroleo font-sans text-[15px] mb-1">Segunda opinión oncológica</h2>
+              <p className="text-xs text-gris-profundo font-serif leading-relaxed">Revisamos tu diagnóstico y tus opciones antes de decidir.</p>
+              <span className="text-xs text-acero font-medium font-sans mt-3 inline-block group-hover:underline">Ver cómo funciona →</span>
             </Link>
 
             <WAButtonConSelector
