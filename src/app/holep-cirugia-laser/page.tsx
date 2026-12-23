@@ -117,7 +117,7 @@ const faqSchema = {
       name: "¿Cuánto tiempo estaré hospitalizado?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "24 a 48 horas. La mayoría de pacientes se va a casa al segundo día — significativamente menos que cirugía abierta (5-7 días).",
+        text: "En general, 24 a 48 horas. La mayoría de pacientes se va a casa al segundo día — significativamente menos que cirugía abierta (5-7 días).",
       },
     },
     {
@@ -125,7 +125,7 @@ const faqSchema = {
       name: "¿Cuántos días tendré sonda?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "1 a 2 días. Se retira antes del alta o al día siguiente en consulta — mucho menor que cirugía abierta (5-7 días) o TURP (2-3 días).",
+        text: "En general, 1 a 2 días. Se retira antes del alta o al día siguiente en consulta — mucho menor que cirugía abierta (5-7 días) o TURP (2-3 días).",
       },
     },
     {
@@ -141,7 +141,7 @@ const faqSchema = {
       name: "¿Afectará mi función sexual?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Erección: se preserva en >90% si la función era normal antes. Eyaculación: >90% tendrá eyaculación retrógrada (semen va a vejiga, no hacia afuera), lo que no afecta el orgasmo ni el placer. Esto es común a TURP y cirugía abierta también.",
+        text: "Erección: se preserva en >90% si la función era normal antes. Eyaculación: aproximadamente 9 de cada 10 pacientes tienen eyaculación retrógrada tras HoLEP convencional (el semen va a la vejiga y no sale al exterior), según la información para pacientes de la British Association of Urological Surgeons (BAUS). No impide la erección ni el orgasmo, aunque algunos pacientes notan la sensación distinta. También ocurre con TURP y con la cirugía abierta.",
       },
     },
     {
@@ -173,7 +173,7 @@ const faqSchema = {
       name: "¿Cuándo veré mejoría en síntomas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mejoría inmediata después de retirar la sonda (día 1-2). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses.",
+        text: "Mejoría inmediata después de retirar la sonda (día 1-2). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses. Son tiempos orientativos: cada paciente evoluciona distinto.",
       },
     },
     {
@@ -189,7 +189,7 @@ const faqSchema = {
       name: "¿HoLEP puede detectar cáncer de próstata?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. El tejido extraído se analiza en patología. En aproximadamente 5-15% de los casos se detecta cáncer no diagnosticado previamente, casi siempre de bajo riesgo. Si se encuentra, se define el seguimiento o, si hace falta, un tratamiento oncológico posterior (cirugía robótica, radioterapia).",
+        text: "Sí. El tejido extraído se analiza en patología. En aproximadamente 5-15% de los casos se detecta cáncer no diagnosticado previamente; muchos de estos tumores son de bajo riesgo, aunque cada hallazgo requiere una valoración individualizada. Si se encuentra, se define el seguimiento o, si hace falta, un tratamiento oncológico posterior (cirugía robótica, radioterapia).",
       },
     },
     {
@@ -237,7 +237,7 @@ const faqSchema = {
       name: "¿Por qué elegir al Dr. Quiroz para HoLEP?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Especialidad en Urología (INCMNSZ-UNAM), alta especialidad en Urología Oncológica (INCan) y posgrado en Cirugía Robótica (Hospital Israelita Albert Einstein, Brasil); certificado por el Consejo Nacional Mexicano de Urología. Es profesor titular de la residencia de Urología del Hospital General de León, donde su equipo presentó una serie de 177 enucleaciones con láser de fibra de tulio. Enfoque en preservación de función y seguimiento personalizado.",
+        text: "Especialidad en Urología (INCMNSZ-UNAM), alta especialidad en Urología Oncológica (INCan) y posgrado en Cirugía Robótica (Hospital Israelita Albert Einstein, Brasil); certificado por el Consejo Nacional Mexicano de Urología. Es profesor titular de la residencia de Urología del Hospital General de León. Es coautor, con los residentes O. Varela Barraza y L. G. Sánchez Vázquez, de una serie de 177 pacientes operados con enucleación con láser de fibra de tulio (143 analizados), presentada en el Congreso de la Sociedad Mexicana de Urología 2026. Enfoque en preservación de función y seguimiento personalizado.",
       },
     },
   ],

@@ -21,7 +21,7 @@ export const REVISIONES: Record<string, string> = {
   "/granitos-en-el-pene": "2026-11-07",
   "/hematuria": "2026-11-07",
   "/hiperplasia-prostatica-benigna": "2026-11-17",
-  "/holep-cirugia-laser": "2026-12-17",
+  "/holep-cirugia-laser": "2026-12-23",
   "/infeccion-urinaria": "2026-11-20",
   "/medicamentos-prostata": "2026-11-07",
   "/pet-psma-leon": "2026-11-17",

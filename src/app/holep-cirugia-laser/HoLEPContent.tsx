@@ -192,7 +192,7 @@ export default function HoLEPContent() {
                   },
                   {
                     title: "Análisis patológico completo",
-                    desc: "El tejido se conserva para descartar cáncer oculto (≈5-15% de casos, casi siempre de bajo riesgo)",
+                    desc: "El tejido se conserva para descartar cáncer oculto (≈5-15% de casos; muchos de estos tumores son de bajo riesgo, aunque cada hallazgo requiere una valoración individualizada)",
                   },
                 ].map((item) => (
                   <div
@@ -337,7 +337,7 @@ export default function HoLEPContent() {
                 title: "Análisis Patológico Completo",
                 desc: "El tejido extraído se conserva intacto para análisis.",
                 highlight:
-                  "Detecta cáncer no diagnosticado previamente en ≈5-15% de los casos, casi siempre de bajo riesgo.",
+                  "Detecta cáncer no diagnosticado previamente en ≈5-15% de los casos; muchos de estos tumores son de bajo riesgo, aunque cada hallazgo requiere una valoración individualizada.",
               },
               {
                 icon: (
@@ -527,8 +527,7 @@ export default function HoLEPContent() {
                 <p className="font-serif text-gris-profundo text-sm">
                   <strong className="font-sans text-petroleo">Nota importante:</strong> Durante
                   HoLEP el tejido extraído se analiza en patología. Si se detectan células
-                  cancerosas no diagnosticadas previamente (≈5-15% de los casos, casi siempre de bajo
-                  riesgo), se define el seguimiento o, si hace falta,
+                  cancerosas no diagnosticadas previamente (≈5-15% de los casos; muchos de estos tumores son de bajo riesgo, aunque cada hallazgo requiere una valoración individualizada), se define el seguimiento o, si hace falta,
                   tratamiento oncológico posterior.
                 </p>
               </div>
@@ -565,7 +564,7 @@ export default function HoLEPContent() {
               {
                 n: "5",
                 title: "Recuperación",
-                desc: "Sonda vesical por 1-2 días. Alta hospitalaria 24-48 horas. Actividades ligeras desde la primera semana; esfuerzo, ejercicio y relaciones sexuales a partir de las 4 semanas.",
+                desc: "En general: sonda vesical por 1-2 días y alta hospitalaria a las 24-48 horas. Actividades ligeras desde la primera semana; esfuerzo, ejercicio y relaciones sexuales a partir de las 4 semanas.",
               },
             ].map((paso) => (
               <motion.div
@@ -624,6 +623,11 @@ export default function HoLEPContent() {
                   </div>
                 ))}
               </div>
+              <p className="mt-6 text-xs font-serif text-gris-profundo">
+                Los tiempos son orientativos: dependen del tamaño de la próstata, de tu estado de
+                salud y de cómo evoluciones. En cada consulta de seguimiento ajustamos las
+                indicaciones.
+              </p>
             </motion.div>
 
             {/* Qué esperar */}
@@ -644,7 +648,7 @@ export default function HoLEPContent() {
                   ["Urgencia urinaria", "primeras semanas (mejora gradualmente con ejercicios de Kegel)"],
                   ["Escapes leves de orina", "al toser o hacer esfuerzo en las primeras semanas (temporal, mejora con ejercicios de Kegel)"],
                   ["Ardor al orinar", "primeros días (temporal, controlado con medicamento)"],
-                  ["Eyaculación retrógrada", "semen va a vejiga — no afecta orgasmo ni erección"],
+                  ["Eyaculación retrógrada", "aproximadamente 9 de cada 10 pacientes tras HoLEP convencional (BAUS): el semen va a la vejiga; no impide la erección ni el orgasmo"],
                 ].map(([bold, rest]) => (
                   <li key={bold} className="flex items-start gap-3">
                     <span className="text-quirurgico flex-shrink-0 font-sans font-bold">✓</span>
@@ -654,6 +658,18 @@ export default function HoLEPContent() {
                   </li>
                 ))}
               </ul>
+              <p className="mt-4 text-xs font-serif text-gris-profundo">
+                Fuente de la frecuencia de eyaculación retrógrada:{" "}
+                <a
+                  href="https://www.baus.org.uk/_userfiles/pages/files/Patients/Leaflets/HoLEP.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-sans text-acero underline underline-offset-2 hover:text-petroleo"
+                >
+                  BAUS, información para pacientes sobre HoLEP (PDF, en inglés)
+                </a>
+                .
+              </p>
               <div className="mt-6 p-4 bg-acero/10 rounded-lg">
                 <p className="text-xs font-serif text-gris-profundo">
                   <strong className="font-sans text-petroleo">Consultar urgente si:</strong>{" "}
@@ -872,11 +888,11 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿Cuánto tiempo estaré hospitalizado?",
-                a: "24 a 48 horas. La mayoría de pacientes se va a casa al segundo día — significativamente menos que cirugía abierta (5-7 días).",
+                a: "En general, 24 a 48 horas. La mayoría de pacientes se va a casa al segundo día — significativamente menos que cirugía abierta (5-7 días).",
               },
               {
                 q: "¿Cuántos días tendré sonda?",
-                a: "1 a 2 días. Se retira antes del alta o al día siguiente en consulta — mucho menor que cirugía abierta (5-7 días) o TURP (2-3 días).",
+                a: "En general, 1 a 2 días. Se retira antes del alta o al día siguiente en consulta — mucho menor que cirugía abierta (5-7 días) o TURP (2-3 días).",
               },
               {
                 q: "¿Tendré incontinencia urinaria después?",
@@ -884,7 +900,7 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿Afectará mi función sexual?",
-                a: "Erección: se preserva en >90% si la función era normal antes. Eyaculación: >90% tendrá eyaculación retrógrada (semen va a vejiga, no hacia afuera), lo que no afecta el orgasmo ni el placer. Esto es común a TURP y cirugía abierta también.",
+                a: "Erección: se preserva en >90% si la función era normal antes. Eyaculación: aproximadamente 9 de cada 10 pacientes tienen eyaculación retrógrada tras HoLEP convencional (el semen va a la vejiga y no sale al exterior), según la información para pacientes de la British Association of Urological Surgeons (BAUS). No impide la erección ni el orgasmo, aunque algunos pacientes notan la sensación distinta. También ocurre con TURP y con la cirugía abierta.",
               },
               {
                 q: "¿Cuándo podré retomar actividad sexual?",
@@ -900,7 +916,7 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿Cuándo veré mejoría en síntomas?",
-                a: "Mejoría inmediata después de retirar la sonda (día 1-2). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses.",
+                a: "Mejoría inmediata después de retirar la sonda (día 1-2). Puede haber urgencia y frecuencia inicial que mejoran en 2-4 semanas. Mejoría completa del flujo urinario: 1-3 meses. Son tiempos orientativos: cada paciente evoluciona distinto.",
               },
               {
                 q: "¿Necesitaré otra cirugía en el futuro?",
@@ -908,7 +924,7 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿HoLEP puede detectar cáncer de próstata?",
-                a: "Sí. El tejido extraído se analiza en patología. En aproximadamente 5-15% de los casos se detecta cáncer no diagnosticado previamente, casi siempre de bajo riesgo. Si se encuentra, se define el seguimiento o, si hace falta, un tratamiento oncológico posterior (cirugía robótica, radioterapia).",
+                a: "Sí. El tejido extraído se analiza en patología. En aproximadamente 5-15% de los casos se detecta cáncer no diagnosticado previamente; muchos de estos tumores son de bajo riesgo, aunque cada hallazgo requiere una valoración individualizada. Si se encuentra, se define el seguimiento o, si hace falta, un tratamiento oncológico posterior (cirugía robótica, radioterapia).",
               },
               {
                 q: "¿Cuánto cuesta HoLEP en León?",
@@ -932,7 +948,7 @@ export default function HoLEPContent() {
               },
               {
                 q: "¿Por qué elegir al Dr. Quiroz para HoLEP?",
-                a: "Especialidad en Urología (INCMNSZ-UNAM), alta especialidad en Urología Oncológica (INCan) y posgrado en Cirugía Robótica (Hospital Israelita Albert Einstein, Brasil); certificado por el Consejo Nacional Mexicano de Urología. Es profesor titular de la residencia de Urología del Hospital General de León, donde su equipo presentó una serie de 177 enucleaciones con láser de fibra de tulio. Enfoque en preservación de función y seguimiento personalizado.",
+                a: "Especialidad en Urología (INCMNSZ-UNAM), alta especialidad en Urología Oncológica (INCan) y posgrado en Cirugía Robótica (Hospital Israelita Albert Einstein, Brasil); certificado por el Consejo Nacional Mexicano de Urología. Es profesor titular de la residencia de Urología del Hospital General de León. Es coautor, con los residentes O. Varela Barraza y L. G. Sánchez Vázquez, de una serie de 177 pacientes operados con enucleación con láser de fibra de tulio (143 analizados), presentada en el Congreso de la Sociedad Mexicana de Urología 2026. Enfoque en preservación de función y seguimiento personalizado.",
               },
             ].map((item) => (
               <FAQItem key={item.q} q={item.q}>
@@ -960,8 +976,13 @@ export default function HoLEPContent() {
                 urólogo certificado con alta especialidad en Urología Oncológica y posgrado en
                 Cirugía Robótica. Su formación en centros de excelencia internacionales le otorga el
                 dominio técnico necesario para HoLEP en próstatas de cualquier tamaño. Es
-                profesor titular de la residencia de Urología del Hospital General de León, donde
-                su equipo presentó una serie de 177 enucleaciones con láser de fibra de tulio.
+                profesor titular de la residencia de Urología del Hospital General de León y coautor
+                de una serie de 177 pacientes operados con láser de fibra de tulio (143 analizados),
+                presentada en el Congreso de la Sociedad Mexicana de Urología 2026 (
+                <a href="#experiencia" className="text-acero underline underline-offset-2 hover:text-petroleo">
+                  ver resultados y referencia
+                </a>
+                ).
               </p>
               <ul className="space-y-2 font-serif text-gris-profundo text-sm mb-6">
                 <li>
