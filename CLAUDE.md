@@ -431,6 +431,9 @@ un lockfile regenerado no pueda volver a una versión vulnerable.
 **Sin vulnerabilidades pendientes** (17 dic 2026). `npm run lint` reporta 82 errores de `react/no-unescaped-entities` (comillas en texto): solo estilo,
 no afectan el build.
 
+Regla: todo cambio publicado que pueda mover Search Console (title, H1/H2, textos de la home, páginas
+nuevas) se anota con fecha y hora en vivo en `docs/cambios-seo.md`.
+
 Regla: la auditoría semanal sigue `docs/auditoria-semanal.md` (revisión técnica + una página clínica
 por semana en rotación; reportes en `docs/auditorias/`). Correr `npm audit fix` (sin `--force`), probar con
 build + recorrido de las rutas del sitemap, y actualizar esta tabla. `--force` está
