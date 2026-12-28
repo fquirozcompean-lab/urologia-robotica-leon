@@ -52,15 +52,15 @@ const faqs = [
   },
   {
     q: "¿Necesito traer todos mis estudios?",
-    a: "Es lo ideal. Mientras más información tengas disponible — antígeno prostático, biopsia, estudios de imagen — más completa y precisa será la opinión. Si te falta algún estudio, durante la consulta se definirá qué información adicional se necesita.",
+    a: "Es lo ideal. Mientras más información tengas disponible — el antígeno prostático específico (PSA) si corresponde a tu caso, la biopsia y los estudios de imagen — más completa será la revisión. Si te falta algún estudio, durante la consulta se definirá qué información adicional se necesita.",
   },
   {
     q: "¿Una segunda opinión puede cambiar mi diagnóstico o tratamiento?",
-    a: "Puede confirmarlo o puede ofrecer alternativas que no habías considerado. El objetivo no es contradecir a tu médico, sino asegurar que conoces todas tus opciones antes de decidir.",
+    a: "La valoración puede coincidir con la inicial o señalar aspectos que conviene revisar, y también puede ayudarte a evaluar tus opciones de tratamiento. No sustituye a tu médico ni busca contradecirlo: el objetivo es que entiendas tu caso antes de decidir.",
   },
   {
     q: "¿Cuánto tiempo tengo para pedir una segunda opinión?",
-    a: "En la mayoría de los cánceres urológicos hay tiempo razonable para buscar una segunda opinión sin comprometer el tratamiento. Sin embargo, no conviene retrasarlo demasiado. Si tienes dudas sobre la urgencia de tu caso, escríbenos y te orientamos.",
+    a: "Depende de tu caso: en algunos cánceres urológicos hay margen para pedir una segunda opinión y en otros conviene actuar pronto. Consulta con tu médico tratante cuánto tiempo puedes esperar, para no retrasar tu atención. Si tienes dudas, escríbenos y te orientamos.",
   },
   {
     q: "¿Atienden pacientes de otras ciudades?",
@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: "¿La segunda opinión incluye revisar mis estudios de imagen y patología?",
-    a: "Sí. Parte fundamental de la consulta es revisar tus reportes de patología, laboratorio e imagen para confirmar el diagnóstico y la estadificación.",
+    a: "Sí. Revisamos tus estudios de imagen y sus reportes, además de tus reportes de patología y laboratorio. Revisar el reporte de patología no es lo mismo que volver a analizar el tejido: eso solo lo puede hacer un patólogo con las laminillas o los bloques de tu biopsia. Cuando hace falta, un patólogo oncólogo de confianza revisa las laminillas.",
   },
   {
     q: "¿Qué pasa si decido tratarme con el Dr. Quiroz después de la segunda opinión?",
@@ -84,7 +84,7 @@ const faqs = [
   },
   {
     q: "¿Qué preguntas conviene hacer en una segunda opinión?",
-    a: "Cuál es tu estadio exacto y cómo se confirmó, qué opciones de tratamiento existen para tu caso (incluyendo vigilancia cuando aplica), los riesgos y efectos secundarios de cada una, cuál es la urgencia real para decidir, y qué experiencia tiene el equipo con casos como el tuyo. En la consulta se responden todas.",
+    a: "Cuál es tu estadio exacto y cómo se confirmó, qué opciones de tratamiento existen para tu caso (incluyendo vigilancia cuando aplica), los riesgos y efectos secundarios de cada una, cuál es la urgencia real para decidir, y qué experiencia tiene el equipo con casos como el tuyo. Puedes traerlas anotadas y las revisamos en la consulta.",
   },
 ];
 
@@ -162,13 +162,15 @@ export default function SegundaOpinionContent() {
             Segunda opinión en cáncer urológico
           </h1>
           <p className="text-xl md:text-2xl font-serif text-editorial/85 leading-relaxed max-w-3xl mx-auto mb-4">
-            Un diagnóstico de cáncer de próstata, riñón o vejiga cambia todo. Antes de
-            decidir tu tratamiento, asegúrate de tener la opinión de un urólogo oncólogo
-            con formación en los centros de excelencia más exigentes de México y
-            Latinoamérica.
+            Recibir un diagnóstico de cáncer de próstata, riñón, vejiga o testículo genera
+            muchas preguntas. Antes de decidir tu tratamiento, revisamos contigo tus estudios,
+            te explicamos qué significan y qué opciones tienes, para que decidas con más
+            claridad.
           </p>
           <p className="text-dorado font-sans font-medium text-sm mb-10">
-            Referencia en Urología Oncológica en el Bajío · Formación en INCan, INCMNSZ y Hospital Albert Einstein, Brasil
+            Urología en el Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán ·
+            Urología Oncológica en el Instituto Nacional de Cancerología · Cirugía robótica en el
+            Hospital Israelita Albert Einstein
           </p>
           <div className="flex justify-center">
             <WAButton
@@ -211,7 +213,7 @@ export default function SegundaOpinionContent() {
             Pedir una segunda opinión no significa desconfiar de tu médico. Significa
             tomar con seriedad una de las decisiones más importantes de tu vida. En
             cáncer urológico, diferentes especialistas pueden proponer enfoques distintos
-            — y conocer todas tus opciones te permite decidir con tranquilidad y
+            — y conocer tus opciones te permite decidir con tranquilidad y
             conocimiento.
           </motion.p>
 
@@ -219,13 +221,13 @@ export default function SegundaOpinionContent() {
             {[
               {
                 Icon: CheckCircle,
-                title: "Confirmar el diagnóstico",
-                text: "Revisar los estudios de patología, imagen y laboratorio para confirmar que el diagnóstico y la estadificación son correctos.",
+                title: "Revisar tu diagnóstico",
+                text: "Revisamos tus estudios de imagen y tus reportes de patología, imagen y laboratorio para ver si la información está completa y es coherente con la etapa de la enfermedad, o si falta algún estudio.",
               },
               {
                 Icon: ListChecks,
-                title: "Conocer todas tus opciones",
-                text: "Cirugía, vigilancia activa, radioterapia, tratamiento sistémico. Cada caso es distinto. Entender las alternativas es tu derecho.",
+                title: "Conocer tus opciones",
+                text: "Cirugía, vigilancia activa, radioterapia o tratamiento sistémico, según tu caso. Te explicamos ventajas, riesgos y por qué conviene una u otra.",
               },
               {
                 Icon: Shield,
@@ -289,7 +291,7 @@ export default function SegundaOpinionContent() {
                 badge: "bg-acero/10 text-acero",
                 badgeText: "Próstata",
                 title: "Cáncer de Próstata",
-                text: "El cáncer urológico más frecuente en hombres. Las decisiones sobre vigilancia activa, prostatectomía robótica o radioterapia dependen del Gleason, el PSA y el estadio. Una segunda opinión ayuda a elegir entre tratar ahora o vigilar, y a entender el impacto de cada opción en la continencia y la función sexual.",
+                text: "El cáncer urológico más frecuente en hombres. Las decisiones sobre vigilancia activa, prostatectomía robótica o radioterapia dependen del Gleason, el antígeno prostático específico (PSA) y el estadio. Una segunda opinión ayuda a elegir entre tratar ahora o vigilar, y a entender el impacto de cada opción en la continencia y la función sexual.",
                 link: "/cancer-prostata",
                 linkText: "Más sobre cáncer de próstata",
                 waMensaje: WA_PROSTATA,
@@ -301,7 +303,7 @@ export default function SegundaOpinionContent() {
                 badge: "bg-quirurgico/10 text-acero",
                 badgeText: "Renal",
                 title: "Cáncer Renal (de riñón)",
-                text: "No todos los tumores renales requieren extirpar el riñón completo. La nefrectomía parcial robótica permite, en muchos casos, eliminar el tumor preservando el riñón sano. Una segunda opinión puede revelar opciones de preservación que no siempre se ofrecen de primera instancia.",
+                text: "No todos los tumores renales requieren extirpar el riñón completo. La nefrectomía parcial robótica permite, en muchos casos, eliminar el tumor preservando el riñón sano. En la segunda opinión revisamos si en tu caso es posible conservar el riñón y qué implica cada opción.",
                 link: "/cancer-renal",
                 linkText: "Más sobre cáncer renal",
                 waMensaje: WA_RENAL,
@@ -313,7 +315,7 @@ export default function SegundaOpinionContent() {
                 badge: "bg-dorado/10 text-dorado-oscuro",
                 badgeText: "Vejiga",
                 title: "Cáncer de Vejiga",
-                text: "El cáncer de vejiga requiere una estadificación precisa para definir si es superficial o invasivo — y esa diferencia cambia radicalmente el tratamiento. Una segunda opinión asegura que la profundidad del tumor y el plan terapéutico son los correctos antes de tomar decisiones mayores.",
+                text: "El cáncer de vejiga requiere una estadificación precisa para definir si es superficial o invasivo — y esa diferencia cambia radicalmente el tratamiento. En la segunda opinión revisamos si el reporte de la resección permite saber si el tumor invade el músculo, si hace falta repetir algún estudio y qué opciones tienes antes de una decisión mayor.",
                 link: "/cancer-vejiga",
                 linkText: "Más sobre cáncer de vejiga",
                 waMensaje: WA_VEJIGA,
@@ -325,9 +327,9 @@ export default function SegundaOpinionContent() {
                 badge: "bg-petroleo/10 text-petroleo",
                 badgeText: "Testicular",
                 title: "Tumor Testicular",
-                text: "El tumor testicular es el cáncer más frecuente en hombres jóvenes de 15 a 35 años y, cuando se diagnostica y estadifica correctamente, uno de los más curables. La decisión crítica llega después de la orquiectomía: vigilancia activa, quimioterapia o radioterapia dependen del tipo histológico y el estadio exacto. Una segunda opinión ayuda a confirmar que el plan no incluye tratamientos innecesarios en estadios tempranos ni deja sin atender un caso que requiere mayor intervención.",
-                link: "",
-                linkText: "",
+                text: "El tumor testicular es el cáncer más frecuente en hombres jóvenes de 15 a 35 años y, cuando se diagnostica y estadifica correctamente, uno de los más curables. La decisión crítica llega después de la orquiectomía: vigilancia activa, quimioterapia o radioterapia dependen del tipo histológico y el estadio exacto. Una segunda opinión ayuda a revisar si el plan corresponde al tipo de tumor y a la etapa, y a comentar si conviene vigilar o dar tratamiento adicional.",
+                link: "/cancer-testicular",
+                linkText: "Más sobre cáncer testicular",
                 waMensaje: WA_TESTICULAR,
                 waMotivo: "segunda-opinion-testicular",
                 waTexto: "Segunda opinión en tumor testicular",
@@ -437,7 +439,7 @@ export default function SegundaOpinionContent() {
               },
               {
                 Icon: FileText,
-                text: "Estudios de imagen: tomografía (TAC), resonancia magnética, gammagrama óseo, ultrasonido",
+                text: "Estudios de imagen —tomografía (TAC), resonancia magnética, gammagrama óseo, ultrasonido—: el disco o enlace con las imágenes y su reporte, si los tienes",
               },
               {
                 Icon: ClipboardList,
@@ -494,7 +496,7 @@ export default function SegundaOpinionContent() {
             transition={{ duration: 0.5 }}
             className="text-3xl md:text-4xl font-bold font-sans text-petroleo text-center mb-10"
           >
-            Por qué una segunda opinión con el Dr. Quiroz
+            Quién revisará tu caso
           </motion.h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
@@ -506,13 +508,13 @@ export default function SegundaOpinionContent() {
               transition={{ duration: 0.5 }}
               className="font-serif text-gris-profundo text-lg leading-relaxed"
             >
-              El Dr. Alejandro Quiroz Compeán consolidó su formación en los centros de
-              mayor exigencia en México y Latinoamérica: el Instituto Nacional de Ciencias
-              Médicas y Nutrición (INCMNSZ), el Instituto Nacional de Cancerología (INCan)
-              — referencia nacional para el tratamiento oncológico — y el Hospital Albert
-              Einstein de São Paulo en cirugía robótica urológica. Esa trayectoria lo ha
-              posicionado como referencia en urología oncológica para médicos del Bajío
-              que derivan sus casos de mayor complejidad.
+              El Dr. Alejandro Quiroz Compeán hizo la residencia en Urología
+              en el Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán (INCMNSZ,
+              UNAM), donde se formó en urología general, oncológica y reconstructiva, y la alta
+              especialidad en Urología Oncológica en el Instituto Nacional de Cancerología
+              (INCan). Después hizo un posgrado en cirugía robótica en el Hospital Israelita
+              Albert Einstein, en São Paulo. Está certificado por el Consejo Nacional Mexicano
+              de Urología.
             </motion.p>
             <motion.p
               variants={fadeUp}
@@ -522,12 +524,11 @@ export default function SegundaOpinionContent() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="font-serif text-gris-profundo text-lg leading-relaxed"
             >
-              Como médico adscrito y titular del programa de residencias en Urología del
-              Hospital General de León, el Dr. Quiroz enfrenta casos oncológicos complejos
-              de manera cotidiana. Estar al frente de la formación de los próximos
-              urólogos de la región exige una actualización continua en evidencia
-              científica — lo que se traduce directamente en un criterio clínico más
-              sólido para evaluar tu caso.
+              Es médico adscrito del Hospital General de León y titular de su programa de
+              residencia de Urología, que cuenta con el aval del Tecnológico de Monterrey. Ahí
+              participa en la formación de nuevos urólogos y en investigación clínica. En la consulta, su papel es ayudarte a entender tu
+              diagnóstico, revisar contigo las opciones y explicarte por qué recomienda una.
+              La decisión es tuya.
             </motion.p>
           </div>
 
@@ -557,7 +558,7 @@ export default function SegundaOpinionContent() {
               {
                 Icon: Building2,
                 label: "Hosp. Gral. León",
-                sub: "Adscrito · Titular de Residencias · Investigación",
+                sub: "Médico adscrito · Titular del programa de residencia de Urología",
               },
             ].map(({ Icon, label, sub }, i) => (
               <motion.div
@@ -640,7 +641,7 @@ export default function SegundaOpinionContent() {
           className="relative max-w-3xl mx-auto text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold font-sans text-editorial mb-4">
-            Toma tu decisión con la mejor información posible
+            Decide con información clara
           </h2>
           <p className="font-serif text-editorial/80 text-lg mb-10 leading-relaxed">
             Solicita tu segunda opinión en cáncer urológico en León, Guanajuato.

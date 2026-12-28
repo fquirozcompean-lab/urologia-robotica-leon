@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title:
     "Segunda Opinión en Cáncer Urológico en León | Próstata, Renal y Vejiga — Dr. Quiroz Compeán",
   description:
-    "¿Tienes un diagnóstico de cáncer urológico? Solicita una segunda opinión con el Dr. Quiroz Compeán, urólogo oncólogo referencia en el Bajío, formado en INCan, INCMNSZ y Hospital Albert Einstein. León, Guanajuato.",
+    "¿Tienes un diagnóstico de cáncer urológico? Revisamos tus estudios, te explicamos tus opciones y resolvemos tus dudas antes de decidir. Urólogo oncólogo en León.",
   keywords: [
     "segunda opinión cáncer próstata León",
     "segunda opinión urólogo oncólogo León",
@@ -15,16 +15,14 @@ export const metadata: Metadata = {
     "segunda opinión tumor testicular León",
     "segunda opinión cáncer próstata Guanajuato",
     "urólogo oncólogo segunda opinión León",
-    "urólogo oncólogo referencia Bajío",
     "confirmar diagnóstico cáncer próstata",
     "valoración oncológica León Guanajuato",
     "segunda opinión urológica León",
-    "INCMNSZ urología oncológica",
   ],
   openGraph: {
     title: "Segunda Opinión en Cáncer Urológico | Dr. Quiroz Compeán — León, Gto.",
     description:
-      "Urólogo oncólogo formado en INCan y Hospital Albert Einstein. Segunda opinión en cáncer de próstata, riñón y vejiga en León, Guanajuato.",
+      "Urólogo oncólogo formado en el Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán y en el Instituto Nacional de Cancerología, con posgrado en cirugía robótica en el Hospital Israelita Albert Einstein. Segunda opinión en cáncer de próstata, riñón, vejiga y testículo en León, Guanajuato.",
     url: "https://urologiaroboticaleon.com/segunda-opinion-oncologica",
     siteName: "Urología Robótica León",
     images: [
@@ -56,7 +54,7 @@ const medicalWebPageSchema = {
   ...revisionSchema("/segunda-opinion-oncologica"),
   name: "Segunda Opinión en Cáncer Urológico",
   description:
-    "Segunda opinión especializada en cáncer de próstata, renal, vejiga y testicular con urólogo oncólogo formado en INCan, INCMNSZ y Hospital Albert Einstein. León, Guanajuato.",
+    "Segunda opinión en cáncer de próstata, renal, vejiga y testicular: revisión de estudios y explicación de opciones con urólogo oncólogo formado en el Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán y en el Instituto Nacional de Cancerología. León, Guanajuato.",
   url: "https://urologiaroboticaleon.com/segunda-opinion-oncologica",
   about: {
     "@type": "MedicalCondition",
@@ -90,7 +88,7 @@ const faqSchema = {
       name: "¿Necesito traer todos mis estudios?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Es lo ideal. Mientras más información tengas disponible — antígeno prostático, biopsia, estudios de imagen — más completa y precisa será la opinión. Si te falta algún estudio, durante la consulta se definirá qué información adicional se necesita.",
+        text: "Es lo ideal. Mientras más información tengas disponible — el antígeno prostático específico (PSA) si corresponde a tu caso, la biopsia y los estudios de imagen — más completa será la revisión. Si te falta algún estudio, durante la consulta se definirá qué información adicional se necesita.",
       },
     },
     {
@@ -98,7 +96,7 @@ const faqSchema = {
       name: "¿Una segunda opinión puede cambiar mi diagnóstico o tratamiento?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Puede confirmarlo o puede ofrecer alternativas que no habías considerado. El objetivo no es contradecir a tu médico, sino asegurar que conoces todas tus opciones antes de decidir.",
+        text: "La valoración puede coincidir con la inicial o señalar aspectos que conviene revisar, y también puede ayudarte a evaluar tus opciones de tratamiento. No sustituye a tu médico ni busca contradecirlo: el objetivo es que entiendas tu caso antes de decidir.",
       },
     },
     {
@@ -106,7 +104,7 @@ const faqSchema = {
       name: "¿Cuánto tiempo tengo para pedir una segunda opinión?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "En la mayoría de los cánceres urológicos hay tiempo razonable para buscar una segunda opinión sin comprometer el tratamiento. Sin embargo, no conviene retrasarlo demasiado. Si tienes dudas sobre la urgencia de tu caso, escríbenos y te orientamos.",
+        text: "Depende de tu caso: en algunos cánceres urológicos hay margen para pedir una segunda opinión y en otros conviene actuar pronto. Consulta con tu médico tratante cuánto tiempo puedes esperar, para no retrasar tu atención. Si tienes dudas, escríbenos y te orientamos.",
       },
     },
     {
@@ -122,7 +120,7 @@ const faqSchema = {
       name: "¿La segunda opinión incluye revisar mis estudios de imagen y patología?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. Parte fundamental de la consulta es revisar tus reportes de patología, laboratorio e imagen para confirmar el diagnóstico y la estadificación.",
+        text: "Sí. Revisamos tus estudios de imagen y sus reportes, además de tus reportes de patología y laboratorio. Revisar el reporte de patología no es lo mismo que volver a analizar el tejido: eso solo lo puede hacer un patólogo con las laminillas o los bloques de tu biopsia. Cuando hace falta, un patólogo oncólogo de confianza revisa las laminillas.",
       },
     },
     {
@@ -154,7 +152,7 @@ const faqSchema = {
       name: "¿Qué preguntas conviene hacer en una segunda opinión?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Cuál es tu estadio exacto y cómo se confirmó, qué opciones de tratamiento existen para tu caso (incluyendo vigilancia cuando aplica), los riesgos y efectos secundarios de cada una, cuál es la urgencia real para decidir, y qué experiencia tiene el equipo con casos como el tuyo. En la consulta se responden todas.",
+        text: "Cuál es tu estadio exacto y cómo se confirmó, qué opciones de tratamiento existen para tu caso (incluyendo vigilancia cuando aplica), los riesgos y efectos secundarios de cada una, cuál es la urgencia real para decidir, y qué experiencia tiene el equipo con casos como el tuyo. Puedes traerlas anotadas y las revisamos en la consulta.",
       },
     },
   ],
